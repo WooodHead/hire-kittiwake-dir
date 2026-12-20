@@ -1,0 +1,218 @@
+{
+  "slug": "open-source-ats-and-self-hosted-hiring-guide-2026",
+  "title": "Open-Source ATS & Self-Hosted Recruiting Stack Guide (2026)",
+  "summary": "Active repository health, verified copyleft vs permissive licenses, and hosting effort across Frappe HR, Horilla HR, OpenCATS, OrangeHRM, and more.",
+  "publishedDate": "2026-12-20",
+  "sections": [
+    {
+      "heading": "Catalog Overview and Legal Scope Disclaimer",
+      "paragraphs": [
+        "Our recruiting directory verifies 23 open-source repositories (model: oss) out of 188 total tools. Nineteen sit directly in the oss-self-hosted category covering ATS platforms, full HRMS/ERP suites, job boards, and hiring utilities. Four more complement hiring workflows from adjacent categories: 3 code-execution and contest judges in assessment-testing (Judge0, HUSTOJ, DOMjudge) and 1 self-hosted scheduler in interview-ops (Easy!Appointments).",
+        "Combined, these 23 repositories carry 95,577 GitHub stars as of 2026-12-20 (38,975 stars excluding Odoo's broad 56,602-star ERP repository). Twenty of the 23 saw commits pushed in 2026 (including 19 pushed between 2026-11-14 and 2026-12-20), 1 was last pushed in 2025, and 2 have not been pushed since 2021 or earlier.",
+        "Disclaimer: All license labels, repository health notes, and self-hosted infrastructure cost models in this guide are informational procurement references only. They do not constitute legal counsel, software licensing opinions, employment law advice, HR compliance guidance, or EEO/GDPR legal advice. Have qualified counsel review copyleft, dual-license, and data-protection obligations before modifying or distributing open-source hiring software."
+      ],
+      "bullets": [
+        "License totals across 23 verified repos: 7 GPL-3.0, 6 MIT, 3 AGPL-3.0, 2 Apache-2.0, 2 GPL-2.0, 1 LGPL-3.0, 1 LGPL-2.1, and 1 dual MPL-2.0 / CPL-1.1.",
+        "Category distribution: 19 in oss-self-hosted, 3 in assessment-testing, and 1 in interview-ops.",
+        "Maintenance distribution: 20 pushed in 2026, 1 pushed in 2025 (SpotAxis), and 2 stale (Sentrifugo 2021-07-02, Jobberbase 2019-01-19)."
+      ]
+    },
+    {
+      "heading": "Complete Directory of All 23 Verified Open-Source Recruiting Projects",
+      "paragraphs": [
+        "Every project below lists its verified GitHub repository, license, star count, and last push date verbatim from our 2026-12-20 catalog audit, sorted by GitHub stars descending. Note that star counts reflect overall repository popularity — broad ERP and HRMS suites like Odoo Recruitment and Frappe HR attract far more stars than narrow single-purpose ATS tools."
+      ],
+      "table": {
+        "headers": [
+          "Project",
+          "Catalog Category",
+          "Repository",
+          "Verified License",
+          "Stars",
+          "Last Push",
+          "Primary Fit"
+        ],
+        "rows": [
+          ["Odoo Recruitment", "oss-self-hosted", "odoo/odoo", "LGPL-3.0", "56,602", "2026-12-20", "ERP suite with recruitment module"],
+          ["Frappe HR", "oss-self-hosted", "frappe/hrms", "GPL-3.0", "9,312", "2026-12-20", "Open-source HR, payroll, and hiring"],
+          ["Ever Gauzy", "oss-self-hosted", "ever-co/gauzy", "AGPL-3.0", "8,969", "2026-12-20", "ERP, CRM, HRM, ATS, and PM suite"],
+          ["Easy!Appointments", "interview-ops", "alextselegidis/easyappointments", "GPL-3.0", "4,560", "2026-12-18", "Self-hosted interview scheduler"],
+          ["Judge0", "assessment-testing", "judge0/judge0", "GPL-3.0", "4,542", "2026-12-20", "Sandboxed online code execution engine"],
+          ["HUSTOJ", "assessment-testing", "zhblue/hustoj", "GPL-2.0", "3,839", "2026-12-19", "Online judge for coding contests"],
+          ["Horilla HR", "oss-self-hosted", "horilla/horilla-hr", "LGPL-2.1", "1,572", "2026-12-20", "Open-source HR and recruitment app"],
+          ["OrangeHRM", "oss-self-hosted", "orangehrm/orangehrm", "GPL-3.0", "1,169", "2026-12-15", "Comprehensive HRMS suite"],
+          ["DOMjudge", "assessment-testing", "DOMjudge/domjudge", "GPL-2.0", "931", "2026-12-20", "Programming contest jury system"],
+          ["WP Job Manager", "oss-self-hosted", "Automattic/WP-Job-Manager", "GPL-3.0", "894", "2026-12-15", "WordPress job board plugin"],
+          ["OpenCATS", "oss-self-hosted", "opencats/OpenCATS", "MPL-2.0 / CPL-1.1", "800", "2026-12-19", "Dedicated ATS & staffing CRM"],
+          ["IceHrm", "oss-self-hosted", "gamonoid/icehrm", "GPL-3.0", "743", "2026-12-17", "Employee & HR management system"],
+          ["Sentrifugo", "oss-self-hosted", "sapplica/sentrifugo", "GPL-3.0", "544", "2021-07-02", "Legacy HRMS (no push since 2021)"],
+          ["MintHCM", "oss-self-hosted", "minthcm/minthcm", "AGPL-3.0", "441", "2026-12-13", "Open-source HCM with AI/MCP support"],
+          ["Jobberbase", "oss-self-hosted", "jobberbase/jobberbase", "MIT", "283", "2019-01-19", "Legacy job board (no push since 2019)"],
+          ["AIBF Bias Firewall", "oss-self-hosted", "jbarach2012/AIBF_API", "Apache-2.0", "197", "2026-07-07", "ATS bias-detection audit API"],
+          ["OpenATS", "oss-self-hosted", "chamals3n4/OpenATS", "Apache-2.0", "54", "2026-12-13", "Recruitment and hiring platform"],
+          ["Job Radar", "oss-self-hosted", "maccydee/job-radar", "MIT", "43", "2026-12-20", "Employer job-board watcher utility"],
+          ["SpotAxis", "oss-self-hosted", "Assystant/SpotAxis", "MIT", "35", "2025-10-06", "Lightweight ATS (last push Oct 2025)"],
+          ["Harly", "oss-self-hosted", "Vytral/harly", "MIT", "25", "2026-12-17", "Modern self-hosted ATS alternative"],
+          ["Source ATS", "oss-self-hosted", "academy-ux/openats", "AGPL-3.0", "8", "2026-11-14", "Careers site, scorecards, and offers"],
+          ["CandidLens", "oss-self-hosted", "abhay-yemekar/candidlens", "MIT", "8", "2026-12-16", "Evidence-linked candidate scoring"],
+          ["The Talent App", "oss-self-hosted", "vikashsparxit/the-talent-app", "MIT", "6", "2026-12-17", "Small-team and agency ATS"]
+        ]
+      }
+    },
+    {
+      "heading": "Verified License Tiers: Permissive vs Weak Copyleft vs Strong Copyleft",
+      "paragraphs": [
+        "Open-source recruiting teams often conflate 'free on GitHub' with 'free to modify and commercialize internally or as a hosted service.' License obligations differ dramatically depending on whether you run an unmodified internal instance, customize source code for your own company, or embed code into a commercial product offered to external clients.",
+        "Below is the exact license grouping for all 23 verified repositories. Notably, OpenCATS carries a dual MPL-2.0 / CPL-1.1 license (file-level weak copyleft), Horilla HR uses LGPL-2.1, Odoo Recruitment uses LGPL-3.0, Frappe HR uses GPL-3.0, and three projects (Ever Gauzy, MintHCM, Source ATS) use AGPL-3.0 — which specifically triggers source-disclosure obligations when modified code is accessed by users over a network. Always confirm license nuances with legal counsel."
+      ],
+      "table": {
+        "headers": [
+          "License Tier",
+          "Count",
+          "Specific License(s) & Projects",
+          "Key Procurement & Distribution Implication"
+        ],
+        "rows": [
+          ["Permissive", "8", "MIT (6): Jobberbase, Job Radar, SpotAxis, Harly, CandidLens, The Talent App. Apache-2.0 (2): AIBF Bias Firewall, OpenATS.", "Generally flexible for internal customization and commercial bundling, subject to copyright/notice retention (Apache-2.0 also adds patent terms)."],
+          ["Weak / File-Level Copyleft", "3", "LGPL-3.0 (1): Odoo Recruitment. LGPL-2.1 (1): Horilla HR. MPL-2.0 / CPL-1.1 dual (1): OpenCATS.", "Modifications to existing licensed files or libraries carry sharing duties if distributed, while separate custom modules or linked apps face narrower scope than full GPL/AGPL."],
+          ["Strong Copyleft (GPL)", "9", "GPL-3.0 (7): Frappe HR, Easy!Appointments, Judge0, OrangeHRM, WP Job Manager, IceHrm, Sentrifugo. GPL-2.0 (2): HUSTOJ, DOMjudge.", "Derivative works distributed externally must be released under compatible GPL terms; internal-only private use typically avoids distribution triggers."],
+          ["Network Strong Copyleft (AGPL)", "3", "AGPL-3.0 (3): Ever Gauzy, MintHCM, Source ATS.", "Extends copyleft obligations to users interacting with a modified version over a network — important for staffing agencies or vendors offering client portals."]
+        ]
+      },
+      "bullets": [
+        "If you plan to build a closed-source commercial SaaS or client-branded recruiting portal, prioritize permissive projects (OpenATS, Harly, The Talent App, AIBF Bias Firewall, CandidLens) or consult counsel before touching AGPL-3.0 codebases (Ever Gauzy, MintHCM, Source ATS).",
+        "If you only self-host internally for your own company's hiring team, GPL-3.0 projects like Frappe HR (9,312 stars), OrangeHRM (1,169 stars), IceHrm (743 stars), and Easy!Appointments (4,560 stars) offer mature codebases without requiring public release of purely internal data.",
+        "Pay close attention to OpenCATS's dual MPL-2.0 / CPL-1.1 label: verify per-file headers when inheriting older recruiting-agency extensions or plugins."
+      ]
+    },
+    {
+      "heading": "Repository Health, Active Maintenance & Stale Project Risks",
+      "paragraphs": [
+        "Star counts alone mislead procurement teams. Jobberbase still displays 283 stars despite having no pushed commits since 2019-01-19, and Sentrifugo displays 544 stars despite sitting idle since 2021-07-02. Self-hosting public applicant upload forms on unmaintained web frameworks exposes your organization to unpatched vulnerabilities, broken PHP/Python dependencies, and lost staff time.",
+        "Group repositories by recency and adoption before shortlisting. The table below divides all 23 repos into three practical screening tiers based strictly on catalog push dates and star counts."
+      ],
+      "table": {
+        "headers": [
+          "Health Tier",
+          "Criteria (Catalog Snapshot 2026-12-20)",
+          "Included Projects (Exact Stars & Last Push)",
+          "Recommended Role in Shortlist"
+        ],
+        "rows": [
+          ["Tier 1: Active Flagships", "Pushed in Dec 2026, >= 400 stars", "Odoo Recruitment (56,602; 2026-12-20), Frappe HR (9,312; 2026-12-20), Ever Gauzy (8,969; 2026-12-20), Easy!Appointments (4,560; 2026-12-18), Judge0 (4,542; 2026-12-20), HUSTOJ (3,839; 2026-12-19), Horilla HR (1,572; 2026-12-20), OrangeHRM (1,169; 2026-12-15), DOMjudge (931; 2026-12-20), WP Job Manager (894; 2026-12-15), OpenCATS (800; 2026-12-19), IceHrm (743; 2026-12-17), MintHCM (441; 2026-12-13)", "Primary candidates for production evaluation, community support, and multi-year upkeep."],
+          ["Tier 2: Focused / Emerging 2026", "Pushed in 2026, < 400 stars", "AIBF Bias Firewall (197; 2026-07-07), OpenATS (54; 2026-12-13), Job Radar (43; 2026-12-20), Harly (25; 2026-12-17), Source ATS (8; 2026-11-14), CandidLens (8; 2026-12-16), The Talent App (6; 2026-12-17)", "Pilot in sandbox first; useful for modern lightweight stacks, AI auditing, or permissive forks, but plan for smaller contributor pools."],
+          ["Tier 3: Stale / Caution", "Last push in 2025 or earlier", "SpotAxis (35; 2025-10-06), Sentrifugo (544; 2021-07-02), Jobberbase (283; 2019-01-19)", "Avoid Sentrifugo and Jobberbase for live external candidate portals unless maintaining an internal security fork; review SpotAxis commit activity before relying on it."]
+        ]
+      },
+      "bullets": [
+        "OpenCATS (800 stars, pushed 2026-12-19) remains the standout active, dedicated staffing-agency ATS/CRM among smaller pure-play repositories.",
+        "Frappe HR (9,312 stars), Horilla HR (1,572 stars), OrangeHRM (1,169 stars), and Odoo Recruitment (56,602 stars) work best when you want recruitment tightly linked with employee onboarding, leave, or payroll inside one system.",
+        "Specialized add-ons such as AIBF Bias Firewall (bias auditing API), CandidLens (evidence-linked rubric scoring), Judge0 (code execution sandbox), and Easy!Appointments (interview scheduling) pair well with existing recruiting tools."
+      ]
+    },
+    {
+      "heading": "Worked Case Study: Self-Hosted VPS & Maintenance TCO vs Workable & JazzHR",
+      "paragraphs": [
+        "Open-source licenses cost $0, but self-hosted recruiting systems are rarely free to operate. Below we compare verified published SaaS prices from our catalog (Workable and JazzHR) against two clearly labeled, illustrative internal hosting budgets (planning assumptions only — your labor rates and cloud region will vary).",
+        "Assumption Set A — Small Team Stack (20 staff, 3 open jobs): 4 vCPU / 8 GB VPS with automated backups, domain, and transactional SMTP at $45/mo ($540/yr), 16 hours initial setup at $75/hr ($1,200 one-time), and 4 hours/mo ongoing patching, upgrades, and support at $75/hr ($3,600/yr). Total Year 1 = $540 + $1,200 + $3,600 = $5,340. Year 2+ = $4,140/yr. Three-year total = $5,340 + $4,140 + $4,140 = $13,620.",
+        "Assumption Set B — Mid-Market HA Stack (60 staff, 8 open jobs): Managed database, staging instance, backups, monitoring, and SMTP at $180/mo ($2,160/yr), 40 hours initial deployment/SSO setup at $90/hr ($3,600 one-time), and 8 hours/mo ongoing maintenance at $90/hr ($8,640/yr). Total Year 1 = $2,160 + $3,600 + $8,640 = $14,400. Year 2+ = $10,800/yr. Three-year total = $14,400 + $10,800 + $10,800 = $36,000."
+      ],
+      "table": {
+        "headers": [
+          "Option (Team Size / Role Band)",
+          "Year 1 Cost",
+          "Year 2+ Annual",
+          "3-Year Total",
+          "Source Status",
+          "Cash Break-Even Engineering Hours (Annualized)"
+        ],
+        "rows": [
+          ["JazzHR Hero (≤3 jobs, annual)", "$1,000.00", "$1,000.00", "$3,000.00", "Verified catalog (monthly $1,315.68/yr)", "($1,000 - $540) ÷ $75 = 6.13 hrs/yr"],
+          ["Workable Standard (≤20 staff, annual)", "$3,588.00", "$3,588.00", "$10,764.00", "Verified catalog (monthly $4,308.00/yr)", "($3,588 - $540) ÷ $75 = 40.64 hrs/yr (~3.39 hrs/mo)"],
+          ["Small Self-Hosted Stack (20 staff)", "$5,340.00", "$4,140.00", "$13,620.00", "Illustrative assumption ($45/mo, $75/hr)", "Baseline: 48 hrs/yr ongoing + 16 hrs setup"],
+          ["JazzHR Plus (≤200 jobs, annual)", "$3,480.00", "$3,480.00", "$10,440.00", "Verified catalog (monthly $4,578.96/yr)", "($3,480 - $2,160) ÷ $90 = 14.67 hrs/yr (~1.22 hrs/mo)"],
+          ["Workable Premier (21–100 staff, annual)", "$7,188.00", "$7,188.00", "$21,564.00", "Verified catalog (monthly $8,628.00/yr)", "($7,188 - $2,160) ÷ $90 = 55.87 hrs/yr (~4.66 hrs/mo)"],
+          ["Workable Premier + Texting (+$89/mo)", "$8,256.00", "$8,256.00", "$24,768.00", "Verified catalog ($7,188 + $1,068/yr)", "($8,256 - $2,160) ÷ $90 = 67.73 hrs/yr (~5.64 hrs/mo)"],
+          ["Mid-Market Self-Hosted Stack (60 staff)", "$14,400.00", "$10,800.00", "$36,000.00", "Illustrative assumption ($180/mo, $90/hr)", "Baseline: 96 hrs/yr ongoing + 40 hrs setup"],
+          ["JazzHR Pro (unlimited jobs, annual)", "$5,508.00", "$5,508.00", "$16,524.00", "Verified catalog (monthly $7,247.40/yr)", "($5,508 - $2,160) ÷ $90 = 37.20 hrs/yr (~3.10 hrs/mo)"],
+          ["Workable Enterprise (101–1,000 staff, annual)", "$8,628.00", "$8,628.00", "$25,884.00", "Verified catalog (monthly $10,356.00/yr)", "($8,628 - $2,160) ÷ $90 = 71.87 hrs/yr (~5.99 hrs/mo)"]
+        ]
+      },
+      "bullets": [
+        "Honest takeaway: when engineering time is priced realistically ($75–$90/hr), self-hosting does NOT beat flat-rate SMB ATS tools like JazzHR Plus ($3,480/yr) or Workable Premier ($7,188/yr) on pure cash cost unless your ongoing maintenance drops below 4.66 hrs/mo (vs Workable Premier) or 1.22 hrs/mo (vs JazzHR Plus).",
+        "Self-hosting earns its keep through four non-sticker advantages: full local data ownership for regulated regions, zero surprise per-employee pricing cliffs as headcount scales past 1,000, deep ERP/HRIS customization (Frappe HR, Odoo, Horilla HR), and custom internal or product workflows built on permissive MIT/Apache-2.0 repos.",
+        "If you already maintain shared Kubernetes, Docker, or ERP infrastructure with spare operations capacity, marginal self-hosting hours drop sharply, shifting the break-even math in favor of open source."
+      ]
+    },
+    {
+      "heading": "Operational Pairing Blueprint and Deployment Checklist",
+      "paragraphs": [
+        "Because no single open-source repository matches every commercial recruiting feature, self-hosting teams usually pair a core ATS or HRMS with one or two specialized tools. For example, combining Frappe HR or OpenCATS with Easy!Appointments for candidate booking, Judge0 for sandboxed code tests, and AIBF Bias Firewall for audit logging covers most internal engineering hiring needs without recurring seat licenses."
+      ],
+      "bullets": [
+        "Email deliverability: configure authenticated SMTP (SPF, DKIM, DMARC) before sending interview invites or rejection emails, or candidate replies will land in spam folders.",
+        "File uploads and security: run resume uploads behind virus scanning, size limits, TLS termination, and restricted object storage — especially on older PHP codebases like OpenCATS or WP Job Manager.",
+        "Backups and restore drills: automate encrypted daily database and attachment backups, and run a quarterly test restore onto a clean VPS.",
+        "Privacy and retention workflows: build a repeatable deletion checklist to erase candidate resumes after retention windows expire (consult legal counsel on GDPR/local retention statutes).",
+        "Upgrade discipline: pin release tags, test database migrations in staging before production, and subscribe to upstream security advisories."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which open-source ATS is best for a staffing agency vs an internal HR team?",
+      "a": "Staffing agencies typically start with OpenCATS (800 stars, pushed 2026-12-19, MPL-2.0 / CPL-1.1), which is purpose-built as a recruiting ATS and staffing CRM, or inspect newer agency-friendly MIT repos like The Talent App (6 stars, pushed 2026-12-17). Internal HR teams managing onboarding, leave, or payroll alongside hiring usually gain more value from Frappe HR (9,312 stars, GPL-3.0), Horilla HR (1,572 stars, LGPL-2.1), OrangeHRM (1,169 stars, GPL-3.0), or Odoo Recruitment (56,602 stars, LGPL-3.0)."
+    },
+    {
+      "q": "How does OpenCATS's dual license differ from Frappe HR and Ever Gauzy?",
+      "a": "OpenCATS uses a dual MPL-2.0 / CPL-1.1 file-level weak copyleft license, meaning modifications to covered source files carry sharing duties when distributed, while separate external integrations face lighter restrictions. Frappe HR uses GPL-3.0 (strong copyleft triggered upon distribution). Ever Gauzy, MintHCM, and Source ATS use AGPL-3.0, which extends source-disclosure duties even when users only interact with modified software over a network. Always verify specific use cases with legal counsel."
+    },
+    {
+      "q": "Which open-source repositories in the catalog carry permissive MIT or Apache-2.0 licenses?",
+      "a": "Eight of the 23 verified repositories use permissive licenses: 6 MIT (Jobberbase, Job Radar, SpotAxis, Harly, CandidLens, The Talent App) and 2 Apache-2.0 (AIBF Bias Firewall, OpenATS). Note that Jobberbase has not pushed since 2019-01-19 and SpotAxis since 2025-10-06, so evaluate push recency alongside licensing."
+    },
+    {
+      "q": "Is self-hosting an open-source ATS genuinely cheaper than Workable or JazzHR?",
+      "a": "Not always on pure cash cost once engineering labor is counted. Using illustrative assumptions ($180/mo managed hosting + 8 hrs/mo at $90/hr), a mid-market self-hosted stack costs $14,400 in Year 1 and $10,800/yr thereafter — more than JazzHR Plus ($3,480/yr annual), JazzHR Pro ($5,508/yr annual), Workable Premier ($7,188/yr annual), or Workable Enterprise ($8,628/yr annual). Self-hosting becomes cheaper mainly when shared ops capacity keeps marginal labor below ~4.66 hrs/mo (vs Workable Premier) or when data ownership and customization justify the premium."
+    },
+    {
+      "q": "Are Sentrifugo and Jobberbase still safe choices for new deployments?",
+      "a": "Proceed with caution. Our 2026-12-20 catalog check shows Sentrifugo (GPL-3.0, 544 stars) last pushed on 2021-07-02 and Jobberbase (MIT, 283 stars) last pushed on 2019-01-19. For public-facing job boards and applicant file uploads, actively updated options pushed in late 2026 (such as WP Job Manager, Frappe HR, Horilla HR, OpenCATS, or OpenATS) carry far lower maintenance risk."
+    },
+    {
+      "q": "Can open-source tools replace coding test platforms like HackerRank or interview schedulers like SavvyCal?",
+      "a": "Partially. Judge0 (GPL-3.0, 4,542 stars), HUSTOJ (GPL-2.0, 3,839 stars), and DOMjudge (GPL-2.0, 931 stars) handle code execution and grading if you supply your own test problems and UI, while Easy!Appointments (GPL-3.0, 4,560 stars) handles self-hosted booking. However, they do not bundle validated commercial question libraries, anti-cheat proctoring, or enterprise calendar SLA support."
+    },
+    {
+      "q": "Does this guide provide legal approval for copyleft software or GDPR compliance?",
+      "a": "No. License summaries, maintenance tiers, and self-hosted TCO estimates in this guide are informational procurement references only. They do not constitute legal counsel, software licensing opinions, employment law, or EEO/GDPR compliance advice."
+    }
+  ],
+  "sources": [
+    { "label": "Odoo Recruitment (GitHub)", "url": "https://github.com/odoo/odoo" },
+    { "label": "Frappe HR (GitHub)", "url": "https://github.com/frappe/hrms" },
+    { "label": "Ever Gauzy (GitHub)", "url": "https://github.com/ever-co/gauzy" },
+    { "label": "Easy!Appointments (GitHub)", "url": "https://github.com/alextselegidis/easyappointments" },
+    { "label": "Judge0 (GitHub)", "url": "https://github.com/judge0/judge0" },
+    { "label": "HUSTOJ (GitHub)", "url": "https://github.com/zhblue/hustoj" },
+    { "label": "Horilla HR (GitHub)", "url": "https://github.com/horilla/horilla-hr" },
+    { "label": "OrangeHRM (GitHub)", "url": "https://github.com/orangehrm/orangehrm" },
+    { "label": "DOMjudge (GitHub)", "url": "https://github.com/DOMjudge/domjudge" },
+    { "label": "WP Job Manager (GitHub)", "url": "https://github.com/Automattic/WP-Job-Manager" },
+    { "label": "OpenCATS (GitHub)", "url": "https://github.com/opencats/OpenCATS" },
+    { "label": "IceHrm (GitHub)", "url": "https://github.com/gamonoid/icehrm" },
+    { "label": "Sentrifugo (GitHub)", "url": "https://github.com/sapplica/sentrifugo" },
+    { "label": "MintHCM (GitHub)", "url": "https://github.com/minthcm/minthcm" },
+    { "label": "Jobberbase (GitHub)", "url": "https://github.com/jobberbase/jobberbase" },
+    { "label": "AIBF Bias Firewall (GitHub)", "url": "https://github.com/jbarach2012/AIBF_API" },
+    { "label": "OpenATS (GitHub)", "url": "https://github.com/chamals3n4/OpenATS" },
+    { "label": "Job Radar (GitHub)", "url": "https://github.com/maccydee/job-radar" },
+    { "label": "SpotAxis (GitHub)", "url": "https://github.com/Assystant/SpotAxis" },
+    { "label": "Harly (GitHub)", "url": "https://github.com/Vytral/harly" },
+    { "label": "Source ATS (GitHub)", "url": "https://github.com/academy-ux/openats" },
+    { "label": "CandidLens (GitHub)", "url": "https://github.com/abhay-yemekar/candidlens" },
+    { "label": "The Talent App (GitHub)", "url": "https://github.com/vikashsparxit/the-talent-app" },
+    { "label": "Workable Official Pricing", "url": "https://www.workable.com/pricing" },
+    { "label": "JazzHR Official Pricing", "url": "https://www.jazzhr.com/pricing/" }
+  ]
+}

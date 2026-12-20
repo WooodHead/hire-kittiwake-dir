@@ -1,0 +1,225 @@
+{
+  "slug": "skills-assessment-and-interview-ops-budget-2026",
+  "title": "Skills Assessment, Video Screening & Background Check Budgeting (2026)",
+  "summary": "Flat subscriptions vs pay-per-candidate credits across TestGorilla, HackerRank, CoderPad, CodeSignal, Codility, TestDome, Adaface, Willo, and Checkr.",
+  "publishedDate": "2026-12-20",
+  "sections": [
+    {
+      "heading": "Market Scope and Notice on Procurement Estimates",
+      "paragraphs": [
+        "Across our 188-tool recruiting software directory, 64 products sit in the assessment-testing (36 tools) and interview-ops (28 tools) categories. Exactly 20 of those 64 vendors publish transparent public pricing (13 assessment platforms and 7 interview-ops, video screening, scheduling, and background check tools). Another 40 vendors require sales quotes, and 4 are self-hosted open-source projects covered separately in our open-source ATS guide.",
+        "This guide examines all 20 published-price commercial and freemium tools verified directly on vendor pricing pages as of 2026-12-20. Every dollar amount, annual discount, credit allowance, and seat rule cited below comes verbatim from those published records.",
+        "Disclaimer: All pricing figures, credit calculations, and screening cost comparisons in this guide are informational procurement references only. They do not constitute employment law advice, HR compliance guidance, Equal Employment Opportunity (EEO) counsel, Fair Credit Reporting Act (FCRA) interpretation, or GDPR legal advice. Consult qualified legal counsel before deploying automated candidate screening or background check workflows in regulated jurisdictions."
+      ],
+      "bullets": [
+        "Assessment testing (36 total): 12 commercial published-price, 1 freemium (TestGorilla), 20 quote-only, and 3 open-source code judges (Judge0, DOMjudge, HUSTOJ).",
+        "Interview ops (28 total): 6 commercial published-price, 1 freemium (Metaview), 20 quote-only, and 1 open-source scheduler (Easy!Appointments).",
+        "Quote-only vendors without published pricing include Vervoe, Woven Teams, Qualified, Byteboard, Karat, Glider AI, iMocha, Mercer Mettl, SHL, Criteria, Wonderlic, HackerEarth, Coderbyte, hackajob, Harver, Bryq, WeCP, CodeInterview, Evalground, Geektastic, GoodTime, ModernLoop, Cronofy, BrightHire, Pillar, Quil, HireVue, Spark Hire, VidCruiter, myInterview, Wedge, Interviewer.AI, Certn, Sterling, Crosschq, Xref, Vitay, RefNow, Compa, and Pave."
+      ]
+    },
+    {
+      "heading": "All 13 Published-Price Skills Assessment Tools Compared",
+      "paragraphs": [
+        "Skills assessment pricing splits into two distinct billing structures: flat team subscriptions with included annual or monthly attempt quotas, and pay-per-candidate credit packs. Choosing the wrong model wastes thousands of dollars because unused subscription quotas expire while small credit packs carry steep per-candidate unit prices.",
+        "Entry annual costs span more than 22x from bottom to top: TestTrick Starter starts at $420/yr ($35/mo billed annually), while Codility Starter starts at $9,600/yr ($800/mo billed monthly for 25 invites/mo). That spread reflects differences in library breadth, proctoring, live coding workbenches, and enterprise seats rather than simple markups. The table below documents every published-price assessment tool in our catalog."
+      ],
+      "table": {
+        "headers": [
+          "Tool",
+          "Billing Unit",
+          "Entry Plan & Published Rate",
+          "Included Quota / Extra Rate",
+          "Annualized Entry Cost",
+          "Higher Tiers & Key Terms"
+        ],
+        "rows": [
+          ["TestGorilla", "Flat team (freemium)", "Assessments Core: $215/mo annual ($287/mo monthly)", "Free tier $0; Sourcing sold separately at $74/$134 per seat", "$2,580/yr annual ($3,444/yr monthly)", "Plus $520/mo annual ($6,240/yr); annual saves $864/yr on Core (25.1%)"],
+          ["HackerRank", "Flat team", "Starter: $79/mo", "60 attempts included; unlimited users", "$948/yr ($15.80/attempt at 60)", "Pro $419/mo ($5,028/yr)"],
+          ["CoderPad", "Flat team", "Starter AI: $80/mo", "60/yr included; extra tests $30–$50 each", "$960/yr ($16.00/test at 60)", "Team $400/mo ($4,800/yr, 360/yr); AI $1,000/mo ($12,000/yr)"],
+          ["CodeSignal", "Flat team", "Build: $79/mo annual ($99/mo monthly)", "60 credits/yr included", "$948/yr annual ($1,188/yr monthly)", "Growth $479/mo ($5,748/yr); annual billing saves 20%"],
+          ["Codility", "Flat team", "Starter (25/mo): $800/mo billed monthly", "25 invites/mo (300/yr); 5 platform users", "$9,600/yr ($32.00/invite at 300)", "No annual discount listed; monthly commitment"],
+          ["TestDome", "Per candidate", "No subscription; credit packs", "$20 (5), $16 (25), $10 (100), $8 (300), $7 (600) per candidate", "$100 to $4,200 per pack", "5-pack $100; 25-pack $400; 100-pack $1,000; 300-pack $2,400; 600-pack $4,200"],
+          ["Adaface", "Per candidate", "Pro Credits reference: $900/yr (100 credits)", "$15.00 (12), $10.00 (50), $9.00 (100), $6.00 (500) per credit", "$180/yr to $3,000/yr", "Individual $180/yr (12); Starter $500/yr (50); Pro $900/yr (100); Scale $3,000/yr (500)"],
+          ["Canditech", "Flat team", "Team (100/yr): $150/mo annual ($200/mo monthly)", "100 candidates/yr; 8 users included", "$1,800/yr annual ($2,400/yr monthly)", "Covers Excel, SQL, coding, and video tasks; annual saves $600/yr (25%)"],
+          ["CodeSubmit", "Flat team", "Startup (15/mo): $159.20/mo annual ($199/mo monthly)", "15 credits/mo (180/yr) on Startup", "$1,910.40/yr annual ($2,388/yr monthly)", "Solo $49/mo (3 credits); Scaleup $299/mo ($239.20 annual); Business $499/mo ($399.20 annual); 20% off annual"],
+          ["Equip", "Per candidate", "Pay-per-credit: $30/mo starter", "30 included credits/mo; $1/candidate extra; free CV screen", "$360/yr minimum ($1.00/credit)", "Covers skill tests or one-way AI interviews at $1/candidate"],
+          ["Xobin", "Flat team", "Starter: $58.25/mo ($699/yr listed)", "Coding assessments and proctoring included", "$699/yr", "Annual pricing listed on Starter entry tier"],
+          ["TestTrick", "Flat team", "Starter (600/yr): $35/mo annual ($49/mo monthly)", "600/yr allowance; 3 users included", "$420/yr annual ($588/yr monthly)", "Growth $65/mo ($780/yr); Scale $75/mo ($900/yr); annual saves $168/yr on Starter"],
+          ["SkillRobo", "Flat team", "Starter (30/mo): $40.83/mo annual ($49/mo monthly)", "30/mo (360/yr) on Starter", "$490/yr annual ($588/yr monthly)", "Growth $99/mo ($990/yr); Pro $299/mo ($2,990/yr); annual gives 2 months free"]
+        ]
+      },
+      "bullets": [
+        "Notice how sharply unit cost changes inside HackerRank, CodeSignal, and CoderPad when moving from entry plans to growth plans: HackerRank jumps from $948/yr (Starter) to $5,028/yr (Pro), CodeSignal jumps from $948/yr (Build) to $5,748/yr (Growth), and CoderPad jumps from $960/yr (Starter AI) to $4,800/yr (Team).",
+        "CodeSubmit is listed under slug byte-byte-coders in the catalog, with official pricing at codesubmit.io/pricing and homepage codesubmit.com; TestTrick is listed under slug utopia-test at testtrick.com/pricing.",
+        "TestGorilla separates its sourcing module ($74 or $134 per seat) from Assessments Core ($215/mo annual) and Plus ($520/mo annual). Buyers should verify whether sourcing seats are required before assuming Core covers outbound discovery."
+      ]
+    },
+    {
+      "heading": "All 7 Published-Price Interview-Ops, Video & Background Check Tools",
+      "paragraphs": [
+        "Once technical or aptitude screening narrows the shortlist, teams typically layer four operational tools: calendar scheduling, asynchronous video screening, AI interview note-taking or call highlight reels, and post-offer background checks. Unlike skills testing, several interview-ops tools charge per recruiter seat or per live job role, meaning costs scale with hiring team size rather than applicant volume.",
+        "All 7 commercial and freemium interview-ops vendors with public pricing are summarized below. Checkr and GoodHire publish identical headline rates on their three core report tiers, while Willo and Hireflix demonstrate the classic trade-off between paying per active job slot and paying a flat unlimited subscription."
+      ],
+      "table": {
+        "headers": [
+          "Tool",
+          "Primary Workflow",
+          "Billing Unit",
+          "Published Rate",
+          "Annualized Baseline",
+          "Key Plan Notes"
+        ],
+        "rows": [
+          ["Metaview", "AI interview notetaker", "Per seat (freemium)", "Free $0; paid $60–$100/seat/mo", "$720 to $1,200/seat/yr", "Free tier supports limited searches; Pro published from $60/seat/mo"],
+          ["Willo", "Async video screening", "Per live role", "$59/live role/mo pay-as-you-go", "$708/yr per role", "Unlimited plan $7,997/yr; break-even at 11.30 live roles/mo"],
+          ["Hireflix", "Async video interviews", "Flat team", "Small: $75/mo annual ($150/mo monthly)", "$900/yr annual ($1,800/yr monthly)", "Unlimited seats, jobs, and responses; annual billing saves 50% ($900/yr)"],
+          ["Checkr", "Background checks & API", "Per candidate report", "Basic $29.99; Essential $59.99; Complete $94.99", "$29.99–$94.99 per hire", "Pay-as-you-go model; zero monthly platform fee listed for entry use"],
+          ["GoodHire", "Background screening", "Per candidate report", "Basic $29.99; Essential $59.99; Complete $94.99", "$29.99–$94.99 per hire", "Published tiers apply for organizations running under 50 checks/yr"],
+          ["SavvyCal", "Overlay interview scheduling", "Per seat", "Basic $10/user/mo annual ($12 monthly); Premium $17/user/mo annual", "$120/user/yr annual ($144 monthly)", "Listed under slug chilipiper-hiring in catalog; popular with founder-led teams"],
+          ["Honeit", "Call recording & highlight reels", "Per seat", "Core $79/recruiter seat/mo (billed quarterly)", "$948/yr per recruiter seat", "Hiring manager collaborator seats listed from $19–$31/seat/mo"]
+        ]
+      },
+      "bullets": [
+        "Willo vs Hireflix highlights the slot-pricing trap: 1 live role on Willo costs $708/yr, cheaper than Hireflix Small annual ($900/yr). At 2 live roles ($1,416/yr), Hireflix Small annual becomes $516/yr cheaper while unlocking unlimited jobs and seats. Willo Unlimited ($7,997/yr) only beats pay-as-you-go once a team keeps 12 or more live roles open simultaneously (12 × $59 × 12 = $8,496/yr).",
+        "Background checks represent variable post-selection spend. Because Checkr and GoodHire share identical headline report prices ($29.99, $59.99, $94.99), procurement should evaluate turnaround speed, ATS integrations, county-court pass-through fees, and adverse-action workflow tooling rather than sticker price alone.",
+        "Note that SavvyCal appears in our catalog database under slug chilipiper-hiring with official pricing at savvycal.com/pricing."
+      ]
+    },
+    {
+      "heading": "Worked Case Study 1: Engineering Loop Evaluating 48 vs 150 Candidates per Month",
+      "paragraphs": [
+        "Consider a growing software team running an automated coding or work-sample step before live interviews. We model two realistic volumes: Scenario A screens 48 candidates per month (576 candidates per year), typical of a 40-to-80-person company hiring 6 to 10 engineers annually. Scenario B screens 150 candidates per month (1,800 candidates per year), typical of a scaling engineering org or peak quarterly sprint.",
+        "Step 1 (annualize volume): 48 × 12 = 576 tests/yr; 150 × 12 = 1,800 tests/yr. Step 2 (match packs or plans): on TestDome, a single 600-credit pack costs $4,200 ($7.00/credit; $7.29 effective cost per used test at 576), whereas buying two 25-packs every month costs 12 × ($400 × 2) = $9,600/yr — wasting $5,400/yr on smaller-pack surcharges. At 1,800/yr, three 600-packs total $12,600/yr ($7.00/credit), versus buying one 100-pack ($1,000) plus two 25-packs ($800) every month for $21,600/yr — a $9,000/yr gap.",
+        "Step 3 (check Adaface, Equip, and subscription overages): On Adaface, 576 tests require 1 Scale pack ($3,000 for 500 credits) plus 1 Pro pack ($900 for 100 credits) = $3,900/yr (600 credits, $6.77/used test). At 1,800 tests, 3 Scale packs ($9,000 for 1,500) plus 3 Pro packs ($2,700 for 300) = $11,700/yr ($6.50/credit). On Equip at $1/candidate, 576 tests cost exactly $576/yr ($48/mo), and 1,800 tests cost $1,800/yr ($150/mo). On CoderPad Team ($400/mo = $4,800/yr including 360 tests/yr), Scenario A generates 216 overage tests (576 - 360). At $30/extra test, total spend jumps to $4,800 + (216 × $30) = $11,280/yr; at $50/extra test, it hits $4,800 + (216 × $50) = $15,600/yr — exceeding CoderPad's $12,000/yr AI tier ($1,000/mo)."
+      ],
+      "table": {
+        "headers": [
+          "Platform / Purchasing Strategy",
+          "Scenario A: 48/mo (576/yr)",
+          "Eff. $/Test (576)",
+          "Scenario B: 150/mo (1,800/yr)",
+          "Eff. $/Test (1,800)",
+          "Notes on Quotas & Risk"
+        ],
+        "rows": [
+          ["TestTrick Starter (annual)", "$420/yr", "$0.73", "Exceeds 600/yr cap (needs upgrade/quote)", "n/a", "600/yr included on $35/mo annual Starter; Growth $780/yr, Scale $900/yr"],
+          ["Equip (pay-per-credit)", "$576/yr", "$1.00", "$1,800/yr", "$1.00", "$1/candidate flat; $30/mo starter minimum ($360/yr) easily cleared"],
+          ["SkillRobo Starter/tier check", "Exceeds 360/yr Starter ($490/yr)", "n/a", "Needs higher quota tier", "n/a", "Starter covers 30/mo (360/yr); Growth $990/yr, Pro $2,990/yr (confirm exact caps)"],
+          ["Adaface (annual credit bundles)", "$3,900/yr (1 Scale + 1 Pro)", "$6.77", "$11,700/yr (3 Scale + 3 Pro)", "$6.50", "Exact pack math: 600 credits (576 used) vs 1,800 exact credits"],
+          ["TestDome (pooled 600-packs)", "$4,200/yr (1 × 600-pack)", "$7.29", "$12,600/yr (3 × 600-packs)", "$7.00", "Optimal credit tier; avoids monthly small-pack markup"],
+          ["TestDome (ad-hoc monthly buys)", "$9,600/yr (24 × 25-pack)", "$16.67", "$21,600/yr (12 × 100 + 24 × 25)", "$12.00", "Penalty for unpooled buying: +$5,400/yr (A) and +$9,000/yr (B)"],
+          ["CoderPad Team + overages ($30/$50)", "$11,280–$15,600/yr", "$19.58–$27.08", "Upgrade to AI $12,000/yr or custom", "n/a", "360/yr included; 216 overage tests drive $6,480–$10,800 in fees"],
+          ["HackerRank / CodeSignal / Codility", "Starter/Build (60/yr) & Codility (300/yr) too small", "n/a", "Requires higher quota/sales quote", "n/a", "HackerRank Pro $5,028/yr, CodeSignal Growth $5,748/yr — confirm attempt caps"]
+        ]
+      },
+      "bullets": [
+        "Key lesson: pooling credit purchases cuts TestDome costs by 56.25% in Scenario A ($4,200 vs $9,600) and 41.7% in Scenario B ($12,600 vs $21,600) without switching vendors.",
+        "Watch out for published plan ceilings: entry plans for HackerRank (60 attempts/yr), CodeSignal (60 credits/yr), CoderPad Starter (60/yr), CodeSubmit Startup (180/yr), Canditech Team (100/yr), and Codility Starter (300/yr) all sit well below 576/yr. Teams budgeting only from headline entry prices risk mid-year procurement surprises.",
+        "Flat mid-tier libraries such as TestGorilla Core ($2,580/yr annual) can also compete favorably if you run non-coding aptitude or role-based tests alongside engineering checks, provided you confirm exact invite rules on your tier."
+      ]
+    },
+    {
+      "heading": "Worked Case Study 2: Interview-Ops & Background Check Stack (18 vs 60 Hires per Year)",
+      "paragraphs": [
+        "Now model the downstream interview-ops budget for two hiring profiles. Profile 1 is a 50-person startup running 3 active roles per month, 5 coordinating users, 2 recruiters plus 4 hiring managers, and hiring 18 people per year. Profile 2 is a 200-person growth company running 12 active roles per month, 5 coordinating seats on scheduling/notes (with full-team rollouts costing more proportionally), 2 recruiters plus 4 hiring managers on call reels, and hiring 60 people per year.",
+        "The math below separates fixed seat/platform subscriptions from variable post-offer background checks (Checkr or GoodHire). Notice how upgrading from Basic ($29.99) to Complete ($94.99) adds $65.00 per hire — $1,170.00/yr at 18 hires and $3,900.00/yr at 60 hires. Meanwhile, moving from monthly to annual billing on Hireflix cuts async video spend in half immediately ($900/yr vs $1,800/yr)."
+      ],
+      "table": {
+        "headers": [
+          "Stack Component",
+          "Profile 1: 3 Roles / 18 Hires/yr",
+          "Profile 2: 12 Roles / 60 Hires/yr",
+          "Formula / Pricing Basis"
+        ],
+        "rows": [
+          ["Async Video — Option A: Hireflix Small (annual)", "$900.00/yr", "$900.00/yr", "$75/mo × 12 (unlimited jobs, seats, responses)"],
+          ["Async Video — Option B: Willo (pay-as-you-go)", "$2,124.00/yr", "$8,496.00/yr", "3 roles × $59 × 12 vs 12 roles × $59 × 12"],
+          ["Async Video — Option C: Willo Unlimited", "$7,997.00/yr", "$7,997.00/yr", "Beats Willo PAYG at 12 roles (saves $499/yr)"],
+          ["Scheduling: SavvyCal Basic (5 seats, annual)", "$600.00/yr", "$600.00/yr", "5 × $10/mo × 12 (vs $720/yr monthly)"],
+          ["AI Notes: Metaview Pro (5 seats, $60 vs $100)", "$3,600.00–$6,000.00/yr", "$3,600.00–$6,000.00/yr", "5 × $60 × 12 = $3,600; 5 × $100 × 12 = $6,000"],
+          ["Call Reels: Honeit (2 recruiters + 4 managers)", "$2,808.00–$3,384.00/yr", "$2,808.00–$3,384.00/yr", "(2 × $79 + 4 × $19) × 12 vs (2 × $79 + 4 × $31) × 12"],
+          ["Background Checks: Basic ($29.99)", "$539.82/yr", "$1,799.40/yr", "18 × $29.99 vs 60 × $29.99 (Checkr or GoodHire)"],
+          ["Background Checks: Essential ($59.99)", "$1,079.82/yr", "$3,599.40/yr", "18 × $59.99 vs 60 × $59.99"],
+          ["Background Checks: Complete ($94.99)", "$1,709.82/yr", "$5,699.40/yr", "18 × $94.99 vs 60 × $94.99"],
+          ["Lean Combined Total (Hireflix + SavvyCal + Metaview $60 + Essential)", "$6,179.82/yr", "$8,699.40/yr", "$900 + $600 + $3,600 + Essential checks"],
+          ["Heavy Combined Total (Willo opt. + SavvyCal + Metaview $100 + Honeit $31 + Complete)", "$13,817.82/yr", "$23,680.40/yr", "Profile 1 uses Willo PAYG ($2,124); Profile 2 uses Unlimited ($7,997)"]
+        ]
+      },
+      "bullets": [
+        "Note on GoodHire volume tier: GoodHire's published $29.99 / $59.99 / $94.99 rates explicitly note applicability under 50 checks/yr. Profile 2 (60 hires/yr) should request custom volume pricing from GoodHire or compare Checkr's pay-as-you-go SLA and county pass-through charges.",
+        "Stack overlap check: Teams paying for both Metaview ($3,600–$6,000/yr for 5 seats) and Honeit ($2,808–$3,384/yr for 2 recruiters + 4 managers) should verify whether one tool handles both recruiter screen highlight reels and live panel note summaries before renewing both."
+      ]
+    },
+    {
+      "heading": "Annual Discount Benchmarks and Procurement Checklist",
+      "paragraphs": [
+        "Across our 20 published-price tools, annual prepay discounts range from 0% (Codility monthly, Checkr/GoodHire pay-as-you-go) to 50% (Hireflix Small: $75/mo annual vs $150/mo monthly). Before signing a contract or purchasing bulk credit packs, walk through a disciplined vendor verification checklist so overages and auto-renewals do not erode first-year savings."
+      ],
+      "bullets": [
+        "Hireflix Small: annual saves $900/yr (50.0% off $1,800/yr monthly).",
+        "TestGorilla Assessments Core: annual saves $864/yr (25.1% off $3,444/yr monthly).",
+        "Canditech Team: annual saves $600/yr (25.0% off $2,400/yr monthly).",
+        "CodeSubmit Startup: annual saves $477.60/yr (20.0% off $2,388/yr monthly); Scaleup and Business also offer 20% off annual.",
+        "CodeSignal Build: annual saves $240/yr (20.2% off $1,188/yr monthly).",
+        "TestTrick Starter: annual saves $168/yr (28.6% off $588/yr monthly).",
+        "SavvyCal Basic: annual saves $24/user/yr (16.7% off $144/user/yr monthly), or $120/yr across 5 seats.",
+        "SkillRobo Starter: annual saves $98/yr (16.7% off $588/yr monthly — equivalent to 2 months free).",
+        "Verify credit rollover and expiry rules in writing: ask whether unused annual TestDome, Adaface, CoderPad, or HackerRank credits carry over or expire at month 12.",
+        "Check pass-through fees on background screening (court access fees, international verifications, employment verification calls) so your Checkr or GoodHire budget matches real invoices.",
+        "Document compliance boundaries internally: confirm data retention, candidate consent language, disability accommodations, and automated-scoring disclosures with legal counsel (this guide provides procurement math only, not legal advice)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "When does a pay-per-candidate tool like TestDome, Adaface, or Equip beat a flat subscription?",
+      "a": "Pay-per-candidate models win when hiring volume is spiky, seasonal, or hard to forecast. Equip costs $1/candidate ($30/mo minimum), making 576 candidates/yr cost just $576/yr. TestDome and Adaface avoid recurring seat fees entirely, letting teams buy larger credit packs (for example TestDome 600-pack at $4,200 or Adaface Scale 500-pack at $3,000) only when active hiring ramps up. Flat subscriptions become more predictable when steady monthly volume stays close to the included quota without triggering overage rates like CoderPad's $30–$50 per extra test."
+    },
+    {
+      "q": "Why does CoderPad's total cost spike past 360 tests per year?",
+      "a": "CoderPad Team ($400/mo, or $4,800/yr) includes 360 tests per year, with extra tests billed at $30–$50 each. At 576 tests/yr (48/mo), the 216 overage tests add $6,480 to $10,800 per year, pushing total spend to $11,280–$15,600/yr. At the upper end, that surpasses the $12,000/yr AI tier ($1,000/mo). Teams projecting over 400–500 annual tests should request a quote for the higher tier before committing."
+    },
+    {
+      "q": "At how many live roles does Willo Unlimited become cheaper than Willo pay-as-you-go or Hireflix?",
+      "a": "Willo pay-as-you-go charges $59 per live role/mo ($708/yr per role), and Unlimited costs $7,997/yr. Dividing $7,997 by $708 yields 11.30 live roles — so Unlimited saves money starting at 12 simultaneous live roles ($8,496/yr PAYG vs $7,997/yr Unlimited). Compared against Hireflix Small annual ($900/yr for unlimited jobs, seats, and responses), Hireflix is cheaper starting at just 2 live roles ($1,416/yr on Willo)."
+    },
+    {
+      "q": "Are Checkr and GoodHire priced differently under 50 hires per year?",
+      "a": "No. On their published entry pages verified on 2026-12-20, both Checkr and GoodHire list identical report rates: Basic $29.99, Essential $59.99, and Complete $94.99 per check. GoodHire explicitly notes these published tiers cover fewer than 50 checks per year. Organizations running 50+ annual checks or international screenings should compare volume quotes, pass-through court fees, and ATS integrations directly."
+    },
+    {
+      "q": "What is the biggest hidden gap on headline entry plans for assessment tools?",
+      "a": "Low annual attempt caps. HackerRank Starter ($948/yr), CodeSignal Build ($948/yr annual), and CoderPad Starter AI ($960/yr) each cover only 60 tests/attempts per year (5 per month). Canditech Team ($1,800/yr) covers 100/yr, CodeSubmit Startup ($1,910.40/yr annual) covers 180/yr, and Codility Starter ($9,600/yr) covers 300/yr. A single hiring sprint for 2–3 engineering roles can exhaust an entire year's starter allowance."
+    },
+    {
+      "q": "Are there open-source options instead of paying for HackerRank, CoderPad, or SavvyCal?",
+      "a": "Yes, if you have engineering bandwidth to self-host. Our catalog verifies 3 open-source coding execution/judge projects — Judge0 (GPL-3.0, 4,542 stars), HUSTOJ (GPL-2.0, 3,839 stars), and DOMjudge (GPL-2.0, 931 stars) — plus Easy!Appointments (GPL-3.0, 4,560 stars) for interview scheduling. However, they do not ship managed proctoring, pre-built validated skill libraries, or legal compliance support."
+    },
+    {
+      "q": "Does this budgeting guide confirm legal compliance for automated testing or background checks?",
+      "a": "No. All pricing breakdowns and workflow notes in this guide are informational procurement references only. They do not constitute employment law, EEO, GDPR, FCRA, or HR compliance advice. Always verify adverse-action notices, candidate consent, accessibility accommodations, and AI-scoring regulations with qualified legal counsel."
+    }
+  ],
+  "sources": [
+    { "label": "TestGorilla Official Pricing", "url": "https://www.testgorilla.com/pricing" },
+    { "label": "HackerRank Official Pricing", "url": "https://www.hackerrank.com/pricing/" },
+    { "label": "CoderPad Official Pricing", "url": "https://coderpad.io/pricing/" },
+    { "label": "Codility Official Pricing", "url": "https://www.codility.com/pricing/" },
+    { "label": "CodeSignal Official Pricing", "url": "https://codesignal.com/pricing/" },
+    { "label": "TestDome Official Pricing", "url": "https://www.testdome.com/pricing/" },
+    { "label": "Adaface Official Pricing", "url": "https://www.adaface.com/pricing/" },
+    { "label": "Canditech Official Pricing", "url": "https://www.canditech.io/pricing/" },
+    { "label": "CodeSubmit Official Pricing", "url": "https://codesubmit.io/pricing" },
+    { "label": "Equip Official Pricing", "url": "https://equip.co/pricing/" },
+    { "label": "Xobin Official Pricing", "url": "https://xobin.com/pricing/" },
+    { "label": "TestTrick Official Pricing", "url": "https://testtrick.com/pricing" },
+    { "label": "SkillRobo Official Pricing", "url": "https://www.skillrobo.com/pricing" },
+    { "label": "Metaview Official Pricing", "url": "https://www.metaview.ai/pricing" },
+    { "label": "Willo Official Pricing", "url": "https://www.willo.video/pricing" },
+    { "label": "Hireflix Official Pricing", "url": "https://www.hireflix.com/pricing/" },
+    { "label": "Checkr Official Pricing", "url": "https://checkr.com/pricing" },
+    { "label": "GoodHire Official Pricing", "url": "https://www.goodhire.com/pricing/" },
+    { "label": "SavvyCal Official Pricing", "url": "https://savvycal.com/pricing" },
+    { "label": "Honeit Official Pricing", "url": "https://www.honeit.com/pricing/" }
+  ]
+}

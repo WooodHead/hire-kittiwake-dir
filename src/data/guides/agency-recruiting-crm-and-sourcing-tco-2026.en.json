@@ -1,0 +1,619 @@
+{
+  "slug": "agency-recruiting-crm-and-sourcing-tco-2026",
+  "title": "Agency Recruiting CRM & Candidate Sourcing TCO Guide (2026)",
+  "summary": "Verified per-seat economics for Loxo, Recruit CRM, Manatal, Zoho Recruit, Crelate, Tracker, CATS, Recruiterflow, Juicebox, and ContactOut.",
+  "publishedDate": "2026-12-20",
+  "sections": [
+    {
+      "heading": "Executive Summary: Per-Seat Economics Dominate Recruiting Agency Margins",
+      "paragraphs": [
+        "Unlike corporate HR teams that buy software by company headcount or active requisitions, recruiting agencies and search firms buy software per desk. Every new sourcer, account manager, or full-cycle recruiter adds a recurring seat across the agency CRM, candidate search engine, and contact enrichment add-ons.",
+        "This guide analyzes total cost of ownership (TCO) across all 15 commercial tools with published pricing in the HireKittiwake catalog snapshot dated December 20, 2026: ten agency CRM/ATS platforms (Loxo, Recruit CRM, Manatal, Zoho Recruit, Crelate, Tracker, CATS, Recruiterflow, Top Echelon, and Recruitly), four sourcing and contact enrichment platforms (hireEZ, Juicebox, ContactOut, and RocketReach), plus Factorial ($8/user/mo), the core-ATS HR suite frequently evaluated as a low-cost per-seat baseline.",
+        "The gap between lean modular stacks and premium all-in-one suites is dramatic. At 12 recruiter seats on annual billing, core agency CRM software alone spans from $2,160/yr (Manatal Professional) to $21,456/yr (Loxo Core) — a $19,296/yr spread before adding a single sourcing credit or contact finder seat. At 25 seats, that CRM-only spread widens to $40,200/yr."
+      ],
+      "bullets": [
+        "Entry-tier agency CRMs (Manatal $15, Zoho Recruit $25, Recruitly $25/user/mo annual) keep 5-seat CRM spend under $1,500/yr, leaving budget for dedicated AI search and enrichment tools.",
+        "Mid-to-upper agency CRMs (Top Echelon $79, Crelate $85, CATS $89, Recruit CRM $95, Tracker $99, Recruiterflow $119, Loxo $149/user/mo annual) run $4,740 to $8,940/yr at 5 seats, bundling deeper automation, split-placement networks, outreach sequences, or built-in intelligence.",
+        "Sourcing and enrichment tools do not scale identically: Juicebox ($99/seat annual), RocketReach ($33/seat), and ContactOut ($25/seat Starter) scale per seat, while hireEZ lists a $494/mo Solo Outbound starting rate with custom quotes for multi-seat teams.",
+        "Freemium entry points exist on three catalog tools — Recruitly, Juicebox, and ContactOut — allowing solo recruiters to test workflows at $0 before committing budget."
+      ]
+    },
+    {
+      "heading": "Complete Verified Rate Cards: All 15 Agency CRM, Sourcing, and Seat-Based Tools",
+      "paragraphs": [
+        "Every entry below reflects the exact plan names, pricing units, verified dates, and published notes recorded in HireKittiwake's catalog on December 20, 2026. Pay close attention to higher plan tiers listed in vendor notes, as credit allotments, multichannel sequences, and executive-search features often push growing desks above the entry seat price."
+      ],
+      "table": {
+        "headers": [
+          "Platform",
+          "Catalog Category",
+          "Model / Unit",
+          "Entry Plan",
+          "Annual-Billed ($/mo)",
+          "Monthly-Billed ($/mo)",
+          "Higher Tiers & Verified Notes"
+        ],
+        "rows": [
+          [
+            "Manatal",
+            "Agency CRM",
+            "Commercial / per seat",
+            "Professional",
+            "$15",
+            "$19",
+            "Professional $15/user/mo (15 jobs), Enterprise $35/user/mo, Plus $55/user/mo."
+          ],
+          [
+            "Zoho Recruit",
+            "Agency CRM",
+            "Commercial / per seat",
+            "Standard",
+            "$25",
+            "$30",
+            "Standard $25, Professional $50, Enterprise $75 per user/mo billed annually."
+          ],
+          [
+            "Recruitly",
+            "Agency CRM",
+            "Freemium / per seat",
+            "Solo",
+            "$25",
+            "$25",
+            "Free $0, Solo $25/user/mo, Professional $80/user/mo, Enterprise $120/user/mo."
+          ],
+          [
+            "Top Echelon",
+            "Agency CRM",
+            "Commercial / per seat",
+            "Standard",
+            "$79",
+            "$95",
+            "Standard $79/$95 ($948/$1,140 yr); Professional $95/$115 per user/mo."
+          ],
+          [
+            "Crelate",
+            "Agency CRM",
+            "Commercial / per seat",
+            "Essentials",
+            "$85",
+            "$85",
+            "Essentials $85/user/mo paid annually; Business $119/user/mo."
+          ],
+          [
+            "CATS",
+            "Agency CRM",
+            "Commercial / per seat",
+            "Core",
+            "$89",
+            "$110",
+            "$89/user/mo annual or $110/user/mo monthly."
+          ],
+          [
+            "Recruit CRM",
+            "Agency CRM",
+            "Commercial / per seat",
+            "Pro",
+            "$95",
+            "$95",
+            "Pro $95, Business $135, Enterprise $215 per user/mo with monthly credits."
+          ],
+          [
+            "Tracker",
+            "Agency CRM",
+            "Commercial / per seat",
+            "Core",
+            "$99",
+            "$99",
+            "Core $99/user/mo billed monthly; unlimited jobs and core ATS + CRM."
+          ],
+          [
+            "Recruiterflow",
+            "Agency CRM",
+            "Commercial / per seat",
+            "Platform",
+            "$119",
+            "$119",
+            "Platform Plan $119/user/mo USD with multichannel sequences and automation."
+          ],
+          [
+            "Loxo",
+            "Agency CRM",
+            "Commercial / per seat",
+            "Core",
+            "$149",
+            "$149",
+            "Core starts at $149/user/mo billed annually; unlimited jobs and candidates."
+          ],
+          [
+            "Factorial",
+            "Core ATS (crossover)",
+            "Commercial / per seat",
+            "Starter HR/ATS",
+            "$8",
+            "$8",
+            "Starts at $8/user/mo; modular recruiting and HR bundles tailored to size."
+          ],
+          [
+            "ContactOut",
+            "Sourcing & Outreach",
+            "Freemium / per seat",
+            "Starter / Pro",
+            "$25",
+            "$49",
+            "Free $0, Starter $25/mo, Pro $49/mo; unlimited sales team bundle $299."
+          ],
+          [
+            "RocketReach",
+            "Sourcing & Outreach",
+            "Commercial / per seat",
+            "Essentials",
+            "$33",
+            "$33",
+            "Essentials $33/mo ($399/yr), Pro $75/mo ($899/yr), Ultimate $142/mo ($1,699/yr)."
+          ],
+          [
+            "Juicebox",
+            "Sourcing & Outreach",
+            "Freemium / per seat",
+            "Core",
+            "$99",
+            "$116",
+            "Free $0, Core $99/seat/mo annual, Pro $179/seat/mo; 15% off annual billing."
+          ],
+          [
+            "hireEZ",
+            "Sourcing & Outreach",
+            "Commercial / flat team",
+            "Solo Outbound",
+            "$494",
+            "$494",
+            "Solo recruiters start at $494/mo; team and enterprise stacks custom quoted."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Agency CRM & Seat-Based Cost Matrix: 1, 2, 5, 12, and 25 Recruiter Seats (Annual Billing)",
+      "paragraphs": [
+        "Most recruiting firms scale in predictable steps: an independent solo desk (1 seat), a founding partnership (2 seats), a boutique search firm (5 seats), a regional staffing agency (12 seats), and a multi-desk agency (25 seats). Each cell below multiplies the verified annual-billed entry seat rate by team size, showing the monthly run rate and 12-month cash commitment.",
+        "Pay special attention to the Factorial row. Although Factorial starts at just $8/user/mo ($1,152/yr for 12 seats), it is designed as an SMB HR suite rather than a split-placement staffing CRM. If an employer activates Factorial for all 50 employees rather than 12 hiring users, cost jumps to $400/mo ($4,800/yr) — four times the recruiter-only calculation."
+      ],
+      "table": {
+        "headers": [
+          "Platform (Entry Plan)",
+          "1 Seat",
+          "2 Seats",
+          "5 Seats",
+          "12 Seats",
+          "25 Seats"
+        ],
+        "rows": [
+          [
+            "Factorial (Starter HR/ATS)",
+            "$8/mo ($96/yr)",
+            "$16/mo ($192/yr)",
+            "$40/mo ($480/yr)",
+            "$96/mo ($1,152/yr)",
+            "$200/mo ($2,400/yr)"
+          ],
+          [
+            "Manatal (Professional)",
+            "$15/mo ($180/yr)",
+            "$30/mo ($360/yr)",
+            "$75/mo ($900/yr)",
+            "$180/mo ($2,160/yr)",
+            "$375/mo ($4,500/yr)"
+          ],
+          [
+            "Zoho Recruit (Standard)",
+            "$25/mo ($300/yr)",
+            "$50/mo ($600/yr)",
+            "$125/mo ($1,500/yr)",
+            "$300/mo ($3,600/yr)",
+            "$625/mo ($7,500/yr)"
+          ],
+          [
+            "Recruitly (Solo)",
+            "$25/mo ($300/yr)",
+            "$50/mo ($600/yr)",
+            "$125/mo ($1,500/yr)",
+            "$300/mo ($3,600/yr)",
+            "$625/mo ($7,500/yr)"
+          ],
+          [
+            "Top Echelon (Standard)",
+            "$79/mo ($948/yr)",
+            "$158/mo ($1,896/yr)",
+            "$395/mo ($4,740/yr)",
+            "$948/mo ($11,376/yr)",
+            "$1,975/mo ($23,700/yr)"
+          ],
+          [
+            "Crelate (Essentials)",
+            "$85/mo ($1,020/yr)",
+            "$170/mo ($2,040/yr)",
+            "$425/mo ($5,100/yr)",
+            "$1,020/mo ($12,240/yr)",
+            "$2,125/mo ($25,500/yr)"
+          ],
+          [
+            "CATS (Core)",
+            "$89/mo ($1,068/yr)",
+            "$178/mo ($2,136/yr)",
+            "$445/mo ($5,340/yr)",
+            "$1,068/mo ($12,816/yr)",
+            "$2,225/mo ($26,700/yr)"
+          ],
+          [
+            "Recruit CRM (Pro)",
+            "$95/mo ($1,140/yr)",
+            "$190/mo ($2,280/yr)",
+            "$475/mo ($5,700/yr)",
+            "$1,140/mo ($13,680/yr)",
+            "$2,375/mo ($28,500/yr)"
+          ],
+          [
+            "Tracker (Core)",
+            "$99/mo ($1,188/yr)",
+            "$198/mo ($2,376/yr)",
+            "$495/mo ($5,940/yr)",
+            "$1,188/mo ($14,256/yr)",
+            "$2,475/mo ($29,700/yr)"
+          ],
+          [
+            "Recruiterflow (Platform)",
+            "$119/mo ($1,428/yr)",
+            "$238/mo ($2,856/yr)",
+            "$595/mo ($7,140/yr)",
+            "$1,428/mo ($17,136/yr)",
+            "$2,975/mo ($35,700/yr)"
+          ],
+          [
+            "Loxo (Core)",
+            "$149/mo ($1,788/yr)",
+            "$298/mo ($3,576/yr)",
+            "$745/mo ($8,940/yr)",
+            "$1,788/mo ($21,456/yr)",
+            "$3,725/mo ($44,700/yr)"
+          ]
+        ]
+      },
+      "bullets": [
+        "Monthly-billing surcharge check: On published monthly billing, Manatal rises from $15 to $19/seat (+26.7%), Zoho Recruit from $25 to $30/seat (+20.0%), Top Echelon from $79 to $95/seat (+20.3%), and CATS from $89 to $110/seat (+23.6%). At 12 seats, paying monthly adds $576/yr on Manatal, $720/yr on Zoho Recruit, $2,304/yr on Top Echelon, and $3,024/yr on CATS.",
+        "Annual-commitment baselines: Loxo ($149), Crelate ($85), Recruit CRM ($95), and Recruiterflow ($119) publish flat annual or single headline rates in our snapshot; Tracker ($99) is explicitly billed monthly for its Core plan."
+      ]
+    },
+    {
+      "heading": "Sourcing & Contact Enrichment Seat Matrix (Plus Critical Packaging Caveats)",
+      "paragraphs": [
+        "Agency CRMs manage pipelines, but they rarely cover all passive candidate discovery and verified direct-dial lookups on entry plans. Agencies typically bolt on sourcing engines (Juicebox, hireEZ) or contact enrichment plugins (ContactOut, RocketReach). Two crucial nuances appear in the verified catalog data and must never be misread during budgeting:"
+      ],
+      "table": {
+        "headers": [
+          "Platform",
+          "Billing Basis",
+          "1 Seat",
+          "2 Seats",
+          "5 Seats",
+          "12 Seats",
+          "25 Seats"
+        ],
+        "rows": [
+          [
+            "ContactOut (Starter $25 annual ref.)",
+            "Per seat (Starter)",
+            "$25/mo ($300/yr)",
+            "$50/mo ($600/yr)",
+            "$125/mo ($1,500/yr)",
+            "$300/mo ($3,600/yr)",
+            "$625/mo ($7,500/yr)"
+          ],
+          [
+            "ContactOut (Pro $49 monthly ref.)",
+            "Per seat (Pro)",
+            "$49/mo ($588/yr)",
+            "$98/mo ($1,176/yr)",
+            "$245/mo ($2,940/yr)",
+            "$588/mo ($7,056/yr)",
+            "$1,225/mo ($14,700/yr)"
+          ],
+          [
+            "RocketReach (Essentials $33/mo)",
+            "Per seat (annual note: $399/yr)*",
+            "$33/mo ($396/yr)*",
+            "$66/mo ($792/yr)*",
+            "$165/mo ($1,980/yr)*",
+            "$396/mo ($4,752/yr)*",
+            "$825/mo ($9,900/yr)*"
+          ],
+          [
+            "Juicebox (Core $99 annual)",
+            "Per seat (annual)",
+            "$99/mo ($1,188/yr)",
+            "$198/mo ($2,376/yr)",
+            "$495/mo ($5,940/yr)",
+            "$1,188/mo ($14,256/yr)",
+            "$2,475/mo ($29,700/yr)"
+          ],
+          [
+            "Juicebox (Core $116 monthly)",
+            "Per seat (monthly)",
+            "$116/mo ($1,392/yr)",
+            "$232/mo ($2,784/yr)",
+            "$580/mo ($6,960/yr)",
+            "$1,392/mo ($16,704/yr)",
+            "$2,900/mo ($34,800/yr)"
+          ],
+          [
+            "hireEZ (Solo Outbound $494 flat)",
+            "Flat entry (Solo only)**",
+            "$494/mo ($5,928/yr)",
+            "Custom quote**",
+            "Custom quote**",
+            "Custom quote**",
+            "Custom quote**"
+          ]
+        ]
+      },
+      "bullets": [
+        "*RocketReach rounding note: $33/mo × 12 = $396/yr, while RocketReach's published annual invoice note lists Essentials at $399/yr ($33.25/mo), Pro at $899/yr ($75/mo rounded), and Ultimate at $1,699/yr ($142/mo rounded). At 5 seats on stated annual invoices, Essentials totals $1,995/yr, Pro totals $4,495/yr, and Ultimate totals $8,495/yr.",
+        "ContactOut tier clarity: Our catalog models Starter ($25/mo) and Pro ($49/mo) side by side, plus a published unlimited sales team bundle note at $299. Do not mistake the $25 vs $49 gap for a simple annual discount alone — verify email/phone credit caps between Starter, Pro, and team bundles before assigning licenses.",
+        "**hireEZ multi-seat caveat: $494/mo ($5,928/yr) is strictly the Solo Outbound starting price for a single recruiter. Automated multi-seat calculators may display $494/mo flat across larger teams because team and enterprise stacks are custom quoted; agencies with 2 to 25 desks must request a custom hireEZ quote."
+      ]
+    },
+    {
+      "heading": "Hidden Tier-Upgrade Jumps Inside Multi-Tier Platforms",
+      "paragraphs": [
+        "Even within per-seat platforms that lack abrupt headcount cliffs, agencies frequently hit feature-gate upgrades six months after launch — for example, needing more than 15 open jobs on Manatal Professional, extra monthly credits on Recruit CRM, or advanced API/automation tiers on Zoho Recruit and Recruitly. The table below quantifies annual spend across published higher tiers at 5 and 12 seats."
+      ],
+      "table": {
+        "headers": [
+          "Platform",
+          "Published Tier Ladder ($/user/mo)",
+          "5 Seats Annual ($/yr)",
+          "12 Seats Annual ($/yr)",
+          "Entry → Top Tier Multiplier"
+        ],
+        "rows": [
+          [
+            "Manatal",
+            "Pro $15 → Enterprise $35 → Plus $55",
+            "$900 → $2,100 → $3,300",
+            "$2,160 → $5,040 → $7,920",
+            "3.67×"
+          ],
+          [
+            "Zoho Recruit",
+            "Standard $25 → Pro $50 → Enterprise $75",
+            "$1,500 → $3,000 → $4,500",
+            "$3,600 → $7,200 → $10,800",
+            "3.00×"
+          ],
+          [
+            "Recruitly",
+            "Solo $25 → Pro $80 → Enterprise $120",
+            "$1,500 → $4,800 → $7,200",
+            "$3,600 → $11,520 → $17,280",
+            "4.80×"
+          ],
+          [
+            "Recruit CRM",
+            "Pro $95 → Business $135 → Enterprise $215",
+            "$5,700 → $8,100 → $12,900",
+            "$13,680 → $19,440 → $30,960",
+            "2.26×"
+          ],
+          [
+            "Crelate",
+            "Essentials $85 → Business $119",
+            "$5,100 → $7,140",
+            "$12,240 → $17,136",
+            "1.40×"
+          ],
+          [
+            "Top Echelon",
+            "Standard $79 → Professional $95 (annual)",
+            "$4,740 → $5,700",
+            "$11,376 → $13,680",
+            "1.20×"
+          ],
+          [
+            "Juicebox",
+            "Core $99 → Pro $179 (annual)",
+            "$5,940 → $10,740",
+            "$14,256 → $25,776",
+            "1.81×"
+          ],
+          [
+            "RocketReach",
+            "Essentials $33 → Pro $75 → Ultimate $142",
+            "$1,980 → $4,500 → $8,520*",
+            "$4,752 → $10,800 → $20,448*",
+            "4.30×"
+          ]
+        ]
+      },
+      "bullets": [
+        "*Calculated directly from monthly equivalent rates ($33, $75, $142 × 12). Using RocketReach's exact stated annual bundle prices ($399, $899, $1,699/seat/yr), 5 seats total $1,995, $4,495, and $8,495/yr."
+      ]
+    },
+    {
+      "heading": "Worked Case Study: Total Stack Cost for a 5-Recruiter Tech Search Agency",
+      "paragraphs": [
+        "Real agencies rarely buy a single tool. Consider a 5-recruiter technical search firm with 3 account leads (handling client management and direct contact lookup) and 2 dedicated sourcers (running passive candidate searches and outbound sequences). All 5 recruiters need the core CRM/ATS.",
+        "Below is the exact annual-billed total cost calculation for six realistic stack combinations built verbatim from verified HireKittiwake catalog rates."
+      ],
+      "table": {
+        "headers": [
+          "Stack Scenario",
+          "Component Breakdown (Monthly)",
+          "Combined $/mo",
+          "Annual TCO ($/yr)",
+          "Effective $/Recruiter/mo"
+        ],
+        "rows": [
+          [
+            "Stack A: Lean Modular",
+            "Manatal Pro (5×$15=$75) + ContactOut Starter (5×$25=$125) + RocketReach Essentials (3×$33=$99)",
+            "$299.00",
+            "$3,588.00",
+            "$59.80"
+          ],
+          [
+            "Stack B: Balanced Mid-Market",
+            "Zoho Recruit Pro (5×$50=$250) + Juicebox Core (2×$99=$198) + ContactOut Starter (3×$25=$75)",
+            "$523.00",
+            "$6,276.00",
+            "$104.60"
+          ],
+          [
+            "Stack F: Shared Outbound Desk",
+            "Manatal Pro (5×$15=$75) + hireEZ Solo Outbound (1×$494=$494) + RocketReach Pro (2×$75=$150)",
+            "$719.00",
+            "$8,628.00",
+            "$143.80"
+          ],
+          [
+            "Stack C: All-in-One CRM Core",
+            "Loxo Core (5×$149=$745) + RocketReach Essentials (2×$33=$66)",
+            "$811.00",
+            "$9,732.00",
+            "$162.20"
+          ],
+          [
+            "Stack D: Sequence-Driven Outbound",
+            "Recruiterflow Platform (5×$119=$595) + Juicebox Core (2×$99=$198) + ContactOut Starter (5×$25=$125)",
+            "$918.00",
+            "$11,016.00",
+            "$183.60"
+          ],
+          [
+            "Stack E: High-Credit Search Stack",
+            "Recruit CRM Business (5×$135=$675) + Juicebox Pro (2×$179=$358) + ContactOut Starter (5×$25=$125)",
+            "$1,158.00",
+            "$13,896.00",
+            "$231.60"
+          ]
+        ]
+      },
+      "bullets": [
+        "Step 1 (Role-based licensing beats blanket licensing): In Stack B, putting only the 2 dedicated sourcers on Juicebox Core ($198/mo) instead of all 5 desks ($495/mo) saves $297/mo — $3,564/yr — with zero impact on sourcer throughput.",
+        "Step 2 (Compare CRM consolidation vs modular add-ons): Stack C (Loxo Core for all 5 desks plus 2 RocketReach seats = $9,732/yr) costs $3,456/yr more than Stack B ($6,276/yr), yet keeps CRM, candidate intelligence, and pipeline management under a single login. Ask whether consolidating saves at least 2–3 recruiter hours per week to justify that $3,456 annual delta.",
+        "Step 3 (Verify single-seat sharing rules): Stack F assumes 1 Solo Outbound hireEZ seat ($494/mo) operated by a dedicated research desk — check vendor terms of service carefully, as seat sharing is typically restricted and multi-user access requires custom team licensing.",
+        "Step 4 (Spread across stacks): Annual software TCO for the exact same 5-recruiter agency ranges from $3,588/yr (Stack A) to $13,896/yr (Stack E) — a $10,308/yr gap ($2,061.60 per recruiter per year)."
+      ]
+    },
+    {
+      "heading": "Procurement Checklist: Keeping Seat Creep Under Control",
+      "paragraphs": [
+        "Per-seat subscriptions grow quietly through unused contractor logins, overlapping enrichment tools, and automatic renewals. Run this audit every quarter to protect desk margins."
+      ],
+      "bullets": [
+        "Assign AI search seats by role, not tenure: Only full-time sourcers usually utilize Juicebox Core ($99/mo) or Pro ($179/mo) every day; account managers often cover lookup needs with ContactOut Starter ($25/mo) or RocketReach Essentials ($33/mo).",
+        "Eliminate duplicate contact databases: Agencies routinely pay for ContactOut, RocketReach, and a CRM's built-in credits simultaneously. Run a 30-day match-rate test on 50 target profiles and drop the redundant lookup subscription.",
+        "Watch job-slot caps on low-cost CRMs: Manatal Professional ($15/user/mo) includes 15 jobs; high-volume desks exceeding that limit should budget for Enterprise ($35/user/mo) or Plus ($55/user/mo) upfront rather than getting surprised mid-quarter.",
+        "Reclaim departing recruiter seats immediately: On annual per-seat contracts, verify whether departing team members' seats can be reassigned cleanly to new hires without incurring new seat charges.",
+        "Remember LinkedIn Recruiter and quote-only platforms are separate: Major staffing suites such as Bullhorn, JobDiva, Ceipal, PCRecruiter, and LinkedIn Talent Solutions operate on custom quotes and typically add substantial annual commitments beyond the self-serve rates modeled here."
+      ]
+    },
+    {
+      "heading": "Scope Note and Non-Legal Disclaimer",
+      "paragraphs": [
+        "Important notice: Every dollar rate, plan name, and TCO model in this guide is an informational procurement reference only, compiled from publicly published vendor pricing verified on December 20, 2026. It does not constitute employment law advice, HR compliance guidance, data-broker compliance review, or EEO/GDPR/CCPA legal advice.",
+        "Cold outreach emails, SMS sequences, phone enrichment, candidate consent, and automated data scraping are subject to strict privacy and communications laws (including GDPR, CCPA/CPRA, CAN-SPAM, and TCPA, plus each platform's terms of service). Consult qualified legal counsel and confirm current commercial pricing directly on each vendor's official website before signing."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which agency recruiting CRM is the cheapest per seat with verified pricing?",
+      "a": "Among dedicated agency CRMs verified on December 20, 2026, Manatal Professional is lowest at $15/user/mo annual ($19/user/mo monthly; 15 jobs cap), followed by Zoho Recruit Standard ($25/user/mo annual, $30 monthly) and Recruitly Solo ($25/user/mo; plus a $0 Free tier). Factorial starts lower at $8/user/mo, though it is an SMB HR/ATS crossover rather than a specialized staffing CRM."
+    },
+    {
+      "q": "Why does Loxo cost more than Manatal or Zoho Recruit per seat?",
+      "a": "Loxo Core ($149/user/mo billed annually) positions itself as a combined AI recruiting CRM, ATS, and talent intelligence platform with unlimited jobs and candidates, eliminating some add-ons. Manatal ($15/user/mo) and Zoho Recruit ($25/user/mo) sell lean entry CRM/ATS access that often gets paired with separate sourcing tools (Juicebox, ContactOut, or RocketReach). As our 5-seat case study shows, pairing Manatal with ContactOut and RocketReach ($3,588/yr) still undercuts Loxo Core alone ($8,940/yr), so teams should weigh workflow consolidation against raw license savings."
+    },
+    {
+      "q": "Is hireEZ really $494/mo for a 25-seat recruiting agency?",
+      "a": "No. In the verified catalog note from December 20, 2026, $494/mo ($5,928/yr) is specifically the Solo Outbound starting price for a single recruiter. Team and enterprise hireEZ deployments require custom quotes. Never budget a multi-recruiter outbound desk assuming unlimited seats at $494/mo."
+    },
+    {
+      "q": "What is the real difference between ContactOut at $25/mo and $49/mo?",
+      "a": "Rather than representing only a monthly-vs-annual discount on the same package, our verified catalog notes list Starter at $25/mo and Pro at $49/mo (alongside a $0 Free tier and an unlimited sales team bundle noted at $299). Check email and phone-number lookup quotas carefully before choosing Starter over Pro for high-volume desks."
+    },
+    {
+      "q": "Should a boutique 5-seat agency buy Juicebox Core for every team member?",
+      "a": "Usually not. Juicebox Core runs $99/seat/mo annual ($116 monthly), and Pro runs $179/seat/mo. Giving Core only to 2 dedicated sourcers costs $2,376/yr instead of $5,940/yr for 5 seats — saving $3,564/yr while letting account leads use lower-cost enrichment tools like ContactOut Starter ($25/mo) or RocketReach Essentials ($33/mo)."
+    },
+    {
+      "q": "Are Recruitly, Juicebox, and ContactOut free tiers viable for solo recruiters?",
+      "a": "All three offer $0 Free tiers in the December 20, 2026 catalog snapshot, making them useful for testing workflow fit and validating contact match quality before purchasing annual seats. However, free tiers cap lookup volumes and team collaboration, so active solo desks typically upgrade within their first 30 to 60 days."
+    },
+    {
+      "q": "How does Factorial's $8/user/mo pricing behave for a growing recruiting agency?",
+      "a": "Factorial starts at $8/user/mo (Starter HR/ATS) and scales linearly per licensed user. If only 5 recruiters or hiring staff use it, annual spend is $480/yr; if rolled out across an entire 50-person company as a full HR suite, spend rises to $4,800/yr — before modular add-on bundles. Agencies needing split-placement networks (like Top Echelon), staffing timekeeping (like Tracker), or multichannel outreach sequences (like Recruiterflow) should prioritize dedicated agency CRMs."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Loxo Official Pricing (verified 2026-12-20)",
+      "url": "https://www.loxo.co/pricing"
+    },
+    {
+      "label": "Recruit CRM Official Pricing (verified 2026-12-20)",
+      "url": "https://recruitcrm.io/pricing/"
+    },
+    {
+      "label": "Manatal Official Pricing (verified 2026-12-20)",
+      "url": "https://www.manatal.com/pricing"
+    },
+    {
+      "label": "Zoho Recruit Official Pricing (verified 2026-12-20)",
+      "url": "https://www.zoho.com/recruit/pricing.html"
+    },
+    {
+      "label": "Crelate Official Pricing (verified 2026-12-20)",
+      "url": "https://www.crelate.com/pricing/"
+    },
+    {
+      "label": "Tracker Official Pricing (verified 2026-12-20)",
+      "url": "https://www.tracker-rms.com/pricing/"
+    },
+    {
+      "label": "CATS Official Pricing (verified 2026-12-20)",
+      "url": "https://catsone.com/pricing/"
+    },
+    {
+      "label": "Recruiterflow Official Pricing (verified 2026-12-20)",
+      "url": "https://recruiterflow.com/pricing/"
+    },
+    {
+      "label": "Top Echelon Official Pricing (verified 2026-12-20)",
+      "url": "https://www.topechelon.com/pricing/"
+    },
+    {
+      "label": "Recruitly Official Pricing (verified 2026-12-20)",
+      "url": "https://recruitly.io/pricing/"
+    },
+    {
+      "label": "hireEZ Official Pricing (verified 2026-12-20)",
+      "url": "https://hireez.com/pricing/"
+    },
+    {
+      "label": "Juicebox Official Pricing (verified 2026-12-20)",
+      "url": "https://juicebox.ai/pricing"
+    },
+    {
+      "label": "ContactOut Official Pricing (verified 2026-12-20)",
+      "url": "https://contactout.com/pricing"
+    },
+    {
+      "label": "RocketReach Official Pricing (verified 2026-12-20)",
+      "url": "https://rocketreach.co/pricing"
+    },
+    {
+      "label": "Factorial Official Pricing (verified 2026-12-20)",
+      "url": "https://factorialhr.com/pricing"
+    }
+  ]
+}

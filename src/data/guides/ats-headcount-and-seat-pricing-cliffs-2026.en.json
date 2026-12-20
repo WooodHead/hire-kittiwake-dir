@@ -1,0 +1,620 @@
+{
+  "slug": "ats-headcount-and-seat-pricing-cliffs-2026",
+  "title": "2026 ATS Pricing Cliffs: Headcount Bands vs Job Slots vs Flat Team Rates",
+  "summary": "Compare how Workable, Ashby, JazzHR, Polymer, Betterteam, VIVAHR, and JobScore jump in cost from 10 to 500 employees.",
+  "publishedDate": "2026-12-20",
+  "sections": [
+    {
+      "heading": "Executive Summary: Why List Price Rarely Predicts Year-Two ATS Spend",
+      "paragraphs": [
+        "Most applicant tracking system (ATS) budgets break during year two rather than at contract signature. Entry plans look affordable because buyers evaluate them at today's headcount and open requisitions. Yet commercial ATS vendors rarely bill in smooth, linear increments.",
+        "Across the eight core ATS platforms with verified published pricing in the HireKittiwake catalog as of December 20, 2026 — ApplicantStack, Ashby, Betterteam, JazzHR, JobScore, Polymer, VIVAHR, and Workable — every single vendor enforces step-function tiers. Crossing a single employee headcount boundary or opening one extra job slot can increase monthly software spend by 50% to 248% overnight.",
+        "This guide compares three dominant commercial billing structures: employee headcount bands, active job-slot tiers, and flat team plans (alongside a brief note on per-seat HR/ATS crossover tools such as Factorial). Every plan name, dollar rate, discount note, and official source link is pulled verbatim from the verified HireKittiwake catalog snapshot dated 2026-12-20."
+      ],
+      "bullets": [
+        "Headcount-band pricing (Workable, Ashby) rewards lean hiring surges inside a band, but penalizes company-wide growth even when recruiting slows.",
+        "Active job-slot pricing (JazzHR, JobScore, Polymer, VIVAHR, Betterteam, ApplicantStack) keeps costs low during slow hiring quarters, but creates sharp spikes whenever multiple departments open roles simultaneously.",
+        "Annual billing discounts vary dramatically: Betterteam cuts monthly prices by 50%, JazzHR saves up to 24%, Polymer saves about 20%, JobScore and VIVAHR save about 16%–17%, Workable saves about 17%, Ashby saves 10%, and ApplicantStack charges the same published rate on both cycles.",
+        "Note on Factorial: Factorial is also cataloged under core ATS as a per-seat HR/ATS starting at $8/user/mo (Starter HR/ATS); because its billing scales linearly per licensed seat rather than by headcount band or job slot, we cover Factorial in full inside our companion agency and seat-based TCO guide."
+      ]
+    },
+    {
+      "heading": "Complete Verified Rate Cards Across Eight Core ATS Vendors",
+      "paragraphs": [
+        "Before modeling growth scenarios, procurement teams should separate billing units from headline marketing rates. Vendors advertise their lowest entry tier on annual prepay, while the tier you actually need depends on either total full-time staff or concurrent active job openings.",
+        "The table below summarizes the verified published rate structure recorded on December 20, 2026. All currency values are in US dollars. Note that vendors periodically revise packaging or move larger organizations to custom enterprise agreements; always confirm final contract language directly on each vendor's pricing page."
+      ],
+      "table": {
+        "headers": [
+          "Platform",
+          "Billing Unit",
+          "Entry Plan Name",
+          "Published Tier Bands (Annual-Billed $/mo)",
+          "Published Monthly Rate ($/mo)",
+          "Key Packaging Note"
+        ],
+        "rows": [
+          [
+            "ApplicantStack",
+            "Active job slots",
+            "Starter (1 job)",
+            "1 job: $29.99; ≤5: $49.99; ≤15: $109.99; 16+: $159.99",
+            "$29.99 / $49.99 / $109.99 / $159.99",
+            "Flat published rates across monthly and annual billing; Starter (1 job), Growth (5 jobs), up to $159.99/mo."
+          ],
+          [
+            "Betterteam",
+            "Active job slots",
+            "10 jobs open (catalog ref.)",
+            "1 job: $19.50; ≤3: $49.50; ≤10: $69.50; ≤20: $104.50; ≤40: $199.00",
+            "$39 / $99 / $139 / $209 / $398",
+            "Yearly billing is half the monthly price (50% discount)."
+          ],
+          [
+            "JazzHR",
+            "Active job slots",
+            "Hero (3 jobs)",
+            "≤3 jobs: $83.33; ≤200: $290.00; 201+: $459.00",
+            "$109.64 / $381.58 / $603.95",
+            "Hero $1,000/yr, Plus $3,480/yr, Pro $5,508/yr; annual saves up to 24%."
+          ],
+          [
+            "Polymer",
+            "Active job slots",
+            "Starter (5 jobs)",
+            "≤5 jobs: $99.00; ≤15: $186.00; 16+: $333.00",
+            "$124 / $233 / $415",
+            "Starter $99/$124 (5 jobs), Growth $186/$233, Scale $333/$415; unlimited users."
+          ],
+          [
+            "VIVAHR",
+            "Active job slots",
+            "Lite (3 jobs)",
+            "≤3 jobs: $99.00; ≤10: $165.00; ≤25: $332.00; 26+: $457.00",
+            "$119 / $198 / $398 / $548",
+            "Lite $99/mo, Plus $165/mo, Grow $332/mo, Max $457+/mo billed yearly."
+          ],
+          [
+            "JobScore",
+            "Active job slots",
+            "Start (5 jobs)",
+            "≤2 jobs: $69.00; ≤5: $129.00; ≤25: $399.00",
+            "$83 / $155 / $479",
+            "Lite 2 jobs $69/mo; Start 5 jobs $129/mo billed annually; Scale $399/mo."
+          ],
+          [
+            "Workable",
+            "Employee headcount band",
+            "Standard",
+            "≤20 staff: $299.00; ≤100: $599.00; ≤1,000: $719.00",
+            "$359 / $719 / $863",
+            "Standard $299/mo ($3,588/yr), Premier $599/mo, Enterprise $719/mo; texting +$89/mo."
+          ],
+          [
+            "Ashby",
+            "Employee headcount band",
+            "Foundations",
+            "≤25 staff: $360.00; ≤100: $360.00; ≤1,000: $900.00",
+            "$400 / $400 / $1,000",
+            "Foundations $400/mo shown for 11–25 staff; 10% annual discount available."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Annual-Billing Cost Matrix: Scaling From 10 to 500 Employees",
+      "paragraphs": [
+        "To compare headcount-band platforms fairly against job-slot platforms, buyers must model realistic combinations of company size and active recruiting load. The matrix below uses the exact six scale points defined in HireKittiwake's budget planner: 10 staff / 2 jobs, 25 staff / 4 jobs, 50 staff / 8 jobs, 100 staff / 15 jobs, 250 staff / 25 jobs, and 500 staff / 40 jobs.",
+        "Each cell shows the monthly effective price billed annually, with the full 12-month cash commitment in parentheses. Because JazzHR, Polymer, ApplicantStack, Betterteam, VIVAHR, and JobScore price by open job slots rather than employee count, a 500-person employer with modest turnover can pay substantially less than a 25-person company running a hiring sprint on a headcount-band suite."
+      ],
+      "table": {
+        "headers": [
+          "Platform",
+          "10 staff / 2 jobs",
+          "25 staff / 4 jobs",
+          "50 staff / 8 jobs",
+          "100 staff / 15 jobs",
+          "250 staff / 25 jobs",
+          "500 staff / 40 jobs"
+        ],
+        "rows": [
+          [
+            "ApplicantStack",
+            "$49.99/mo ($599.88/yr)",
+            "$49.99/mo ($599.88/yr)",
+            "$109.99/mo ($1,319.88/yr)",
+            "$109.99/mo ($1,319.88/yr)",
+            "$159.99/mo ($1,919.88/yr)",
+            "$159.99/mo ($1,919.88/yr)"
+          ],
+          [
+            "Betterteam",
+            "$49.50/mo ($594.00/yr)",
+            "$69.50/mo ($834.00/yr)",
+            "$69.50/mo ($834.00/yr)",
+            "$104.50/mo ($1,254.00/yr)",
+            "$199.00/mo ($2,388.00/yr)",
+            "$199.00/mo ($2,388.00/yr)"
+          ],
+          [
+            "Polymer",
+            "$99.00/mo ($1,188.00/yr)",
+            "$99.00/mo ($1,188.00/yr)",
+            "$186.00/mo ($2,232.00/yr)",
+            "$186.00/mo ($2,232.00/yr)",
+            "$333.00/mo ($3,996.00/yr)",
+            "$333.00/mo ($3,996.00/yr)"
+          ],
+          [
+            "JazzHR",
+            "$83.33/mo ($999.96/yr)",
+            "$290.00/mo ($3,480.00/yr)",
+            "$290.00/mo ($3,480.00/yr)",
+            "$290.00/mo ($3,480.00/yr)",
+            "$290.00/mo ($3,480.00/yr)",
+            "$290.00/mo ($3,480.00/yr)"
+          ],
+          [
+            "VIVAHR",
+            "$99.00/mo ($1,188.00/yr)",
+            "$165.00/mo ($1,980.00/yr)",
+            "$165.00/mo ($1,980.00/yr)",
+            "$332.00/mo ($3,984.00/yr)",
+            "$332.00/mo ($3,984.00/yr)",
+            "$457.00/mo ($5,484.00/yr)"
+          ],
+          [
+            "JobScore",
+            "$69.00/mo ($828.00/yr)",
+            "$129.00/mo ($1,548.00/yr)",
+            "$399.00/mo ($4,788.00/yr)",
+            "$399.00/mo ($4,788.00/yr)",
+            "$399.00/mo ($4,788.00/yr)",
+            "$399.00/mo ($4,788.00/yr)*"
+          ],
+          [
+            "Ashby",
+            "$360.00/mo ($4,320.00/yr)",
+            "$360.00/mo ($4,320.00/yr)",
+            "$360.00/mo ($4,320.00/yr)",
+            "$360.00/mo ($4,320.00/yr)",
+            "$900.00/mo ($10,800.00/yr)",
+            "$900.00/mo ($10,800.00/yr)*"
+          ],
+          [
+            "Workable",
+            "$299.00/mo ($3,588.00/yr)",
+            "$599.00/mo ($7,188.00/yr)",
+            "$599.00/mo ($7,188.00/yr)",
+            "$599.00/mo ($7,188.00/yr)",
+            "$719.00/mo ($8,628.00/yr)",
+            "$719.00/mo ($8,628.00/yr)"
+          ]
+        ]
+      },
+      "bullets": [
+        "Note on JazzHR Hero rounding: $83.33 × 12 equals $999.96, which matches JazzHR's published $1,000/yr Hero plan rounded to cents.",
+        "*Upper-band verification note: JobScore's highest published catalog band covers up to 25 active jobs ($399/mo annual), so 40-job employers should request confirmation on custom pricing above 25 roles. Similarly, Ashby's $900/mo annual figure represents the catalog's modeled upper band (up to 1,000 staff) beyond Foundations; firms above 100 employees should confirm current tier pricing directly with Ashby.",
+        "Workable add-on warning: adding Workable's SMS texting module costs +$89/mo (+$1,068/yr), raising 50-staff annual spend from $7,188 to $8,256/yr and 250-staff spend from $8,628 to $9,696/yr."
+      ]
+    },
+    {
+      "heading": "Month-to-Month Flexible Billing Matrix",
+      "paragraphs": [
+        "Annual prepay is not always cheaper over a real calendar year. Seasonal employers, project-based firms, and early-stage startups that hire in short bursts often save cash by paying month-to-month and downgrading between surges. Below are the exact monthly-billed list rates and their annualized 12-month equivalents if held steady all year."
+      ],
+      "table": {
+        "headers": [
+          "Platform",
+          "10 staff / 2 jobs",
+          "25 staff / 4 jobs",
+          "50 staff / 8 jobs",
+          "100 staff / 15 jobs",
+          "250 staff / 25 jobs",
+          "500 staff / 40 jobs"
+        ],
+        "rows": [
+          [
+            "ApplicantStack",
+            "$49.99/mo ($599.88/yr)",
+            "$49.99/mo ($599.88/yr)",
+            "$109.99/mo ($1,319.88/yr)",
+            "$109.99/mo ($1,319.88/yr)",
+            "$159.99/mo ($1,919.88/yr)",
+            "$159.99/mo ($1,919.88/yr)"
+          ],
+          [
+            "Betterteam",
+            "$99.00/mo ($1,188.00/yr)",
+            "$139.00/mo ($1,668.00/yr)",
+            "$139.00/mo ($1,668.00/yr)",
+            "$209.00/mo ($2,508.00/yr)",
+            "$398.00/mo ($4,776.00/yr)",
+            "$398.00/mo ($4,776.00/yr)"
+          ],
+          [
+            "Polymer",
+            "$124.00/mo ($1,488.00/yr)",
+            "$124.00/mo ($1,488.00/yr)",
+            "$233.00/mo ($2,796.00/yr)",
+            "$233.00/mo ($2,796.00/yr)",
+            "$415.00/mo ($4,980.00/yr)",
+            "$415.00/mo ($4,980.00/yr)"
+          ],
+          [
+            "JazzHR",
+            "$109.64/mo ($1,315.68/yr)",
+            "$381.58/mo ($4,578.96/yr)",
+            "$381.58/mo ($4,578.96/yr)",
+            "$381.58/mo ($4,578.96/yr)",
+            "$381.58/mo ($4,578.96/yr)",
+            "$381.58/mo ($4,578.96/yr)"
+          ],
+          [
+            "VIVAHR",
+            "$119.00/mo ($1,428.00/yr)",
+            "$198.00/mo ($2,376.00/yr)",
+            "$198.00/mo ($2,376.00/yr)",
+            "$398.00/mo ($4,776.00/yr)",
+            "$398.00/mo ($4,776.00/yr)",
+            "$548.00/mo ($6,576.00/yr)"
+          ],
+          [
+            "JobScore",
+            "$83.00/mo ($996.00/yr)",
+            "$155.00/mo ($1,860.00/yr)",
+            "$479.00/mo ($5,748.00/yr)",
+            "$479.00/mo ($5,748.00/yr)",
+            "$479.00/mo ($5,748.00/yr)",
+            "$479.00/mo ($5,748.00/yr)"
+          ],
+          [
+            "Ashby",
+            "$400.00/mo ($4,800.00/yr)",
+            "$400.00/mo ($4,800.00/yr)",
+            "$400.00/mo ($4,800.00/yr)",
+            "$400.00/mo ($4,800.00/yr)",
+            "$1,000.00/mo ($12,000.00/yr)",
+            "$1,000.00/mo ($12,000.00/yr)"
+          ],
+          [
+            "Workable",
+            "$359.00/mo ($4,308.00/yr)",
+            "$719.00/mo ($8,628.00/yr)",
+            "$719.00/mo ($8,628.00/yr)",
+            "$719.00/mo ($8,628.00/yr)",
+            "$863.00/mo ($10,356.00/yr)",
+            "$863.00/mo ($10,356.00/yr)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Single-Hire and Single-Job Pricing Cliffs Ranked by Annualized Shock",
+      "paragraphs": [
+        "Every finance director wants to know which exact hiring decision triggers the next invoice tier. The table below quantifies the marginal cost of adding just one employee or opening one additional requisition across the steepest documented thresholds in the catalog (annual billing)."
+      ],
+      "table": {
+        "headers": [
+          "Platform",
+          "Cliff Trigger",
+          "Before → After ($/mo)",
+          "Monthly Jump",
+          "Annualized Shock",
+          "% Increase"
+        ],
+        "rows": [
+          [
+            "JazzHR",
+            "3rd → 4th active job",
+            "$83.33 → $290.00",
+            "+$206.67",
+            "+$2,480.04/yr",
+            "+248.0%"
+          ],
+          [
+            "JobScore",
+            "5th → 6th active job",
+            "$129.00 → $399.00",
+            "+$270.00",
+            "+$3,240.00/yr",
+            "+209.3%"
+          ],
+          [
+            "Betterteam",
+            "1st → 2nd active job",
+            "$19.50 → $49.50",
+            "+$30.00",
+            "+$360.00/yr",
+            "+153.8%"
+          ],
+          [
+            "Ashby",
+            "100th → 101st employee",
+            "$360.00 → $900.00",
+            "+$540.00",
+            "+$6,480.00/yr",
+            "+150.0%"
+          ],
+          [
+            "ApplicantStack",
+            "5th → 6th active job",
+            "$49.99 → $109.99",
+            "+$60.00",
+            "+$720.00/yr",
+            "+120.0%"
+          ],
+          [
+            "VIVAHR",
+            "10th → 11th active job",
+            "$165.00 → $332.00",
+            "+$167.00",
+            "+$2,004.00/yr",
+            "+101.2%"
+          ],
+          [
+            "Workable",
+            "20th → 21st employee",
+            "$299.00 → $599.00",
+            "+$300.00",
+            "+$3,600.00/yr",
+            "+100.3%"
+          ],
+          [
+            "Betterteam",
+            "20th → 21st active job",
+            "$104.50 → $199.00",
+            "+$94.50",
+            "+$1,134.00/yr",
+            "+90.4%"
+          ],
+          [
+            "Polymer",
+            "5th → 6th active job",
+            "$99.00 → $186.00",
+            "+$87.00",
+            "+$1,044.00/yr",
+            "+87.9%"
+          ],
+          [
+            "JobScore",
+            "2nd → 3rd active job",
+            "$69.00 → $129.00",
+            "+$60.00",
+            "+$720.00/yr",
+            "+87.0%"
+          ],
+          [
+            "Polymer",
+            "15th → 16th active job",
+            "$186.00 → $333.00",
+            "+$147.00",
+            "+$1,764.00/yr",
+            "+79.0%"
+          ],
+          [
+            "VIVAHR",
+            "3rd → 4th active job",
+            "$99.00 → $165.00",
+            "+$66.00",
+            "+$792.00/yr",
+            "+66.7%"
+          ],
+          [
+            "JazzHR",
+            "200th → 201st active job",
+            "$290.00 → $459.00",
+            "+$169.00",
+            "+$2,028.00/yr",
+            "+58.3%"
+          ],
+          [
+            "Betterteam",
+            "10th → 11th active job",
+            "$69.50 → $104.50",
+            "+$35.00",
+            "+$420.00/yr",
+            "+50.4%"
+          ],
+          [
+            "VIVAHR",
+            "25th → 26th active job",
+            "$332.00 → $457.00",
+            "+$125.00",
+            "+$1,500.00/yr",
+            "+37.7%"
+          ],
+          [
+            "Workable",
+            "100th → 101st employee",
+            "$599.00 → $719.00",
+            "+$120.00",
+            "+$1,440.00/yr",
+            "+20.0%"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Worked Case Study: A 12-Month Scale-Up From 18 to 65 Employees",
+      "paragraphs": [
+        "Consider a B2B software company starting the year with 18 employees and 3 active requisitions. The team plans a staged expansion across three 4-month windows: Months 1–4 at 18 staff / 3 jobs; Months 5–8 at 32 staff / 6 jobs; and Months 9–12 at 65 staff / 12 jobs. Note the critical procurement trade-off: if the company buys an annual plan upfront sized for its year-end peak (65 staff, 12 jobs), it pays the higher band for all 12 months. If it stays on flexible monthly billing, it pays lower entry tiers during Months 1–4 (and sometimes Months 5–8) before upgrading.",
+        "Below is the exact step-by-step calculation comparing both purchasing strategies across all eight platforms."
+      ],
+      "table": {
+        "headers": [
+          "Platform",
+          "Flex Monthly Math (M1–4 + M5–8 + M9–12)",
+          "Flex 12-mo Total",
+          "Annual Peak Math (12 mo × Peak Band)",
+          "Annual Peak Total",
+          "Difference (Monthly − Annual)"
+        ],
+        "rows": [
+          [
+            "ApplicantStack",
+            "4×$49.99 + 4×$109.99 + 4×$109.99",
+            "$1,079.88",
+            "12×$109.99",
+            "$1,319.88",
+            "-$240.00 (monthly wins)"
+          ],
+          [
+            "Betterteam",
+            "4×$99.00 + 4×$139.00 + 4×$209.00",
+            "$1,788.00",
+            "12×$104.50",
+            "$1,254.00",
+            "+$534.00 (annual wins)"
+          ],
+          [
+            "Polymer",
+            "4×$124.00 + 4×$233.00 + 4×$233.00",
+            "$2,360.00",
+            "12×$186.00",
+            "$2,232.00",
+            "+$128.00 (annual wins)"
+          ],
+          [
+            "VIVAHR",
+            "4×$119.00 + 4×$198.00 + 4×$398.00",
+            "$2,860.00",
+            "12×$332.00",
+            "$3,984.00",
+            "-$1,124.00 (monthly wins)"
+          ],
+          [
+            "JazzHR",
+            "4×$109.64 + 4×$381.58 + 4×$381.58",
+            "$3,491.20",
+            "12×$290.00",
+            "$3,480.00",
+            "+$11.20 (virtual tie)"
+          ],
+          [
+            "Ashby",
+            "4×$400.00 + 4×$400.00 + 4×$400.00",
+            "$4,800.00",
+            "12×$360.00",
+            "$4,320.00",
+            "+$480.00 (annual wins)"
+          ],
+          [
+            "JobScore",
+            "4×$155.00 + 4×$479.00 + 4×$479.00",
+            "$4,452.00",
+            "12×$399.00",
+            "$4,788.00",
+            "-$336.00 (monthly wins)"
+          ],
+          [
+            "Workable (no SMS)",
+            "4×$359.00 + 4×$719.00 + 4×$719.00",
+            "$7,188.00",
+            "12×$599.00",
+            "$7,188.00",
+            "$0.00 (exact tie)"
+          ],
+          [
+            "Workable (+$89 SMS)",
+            "$7,188.00 + 12×$89.00",
+            "$8,256.00",
+            "$7,188.00 + 12×$89.00",
+            "$8,256.00",
+            "$0.00 (exact tie)"
+          ]
+        ]
+      },
+      "bullets": [
+        "Step 1 (Verify band jumps): In Months 1–4 (18 staff, 3 jobs), every vendor sits inside its starter or lower band. Crossing into Month 5 (32 staff, 6 jobs) pushes Workable from ≤20 to ≤100 staff, JazzHR from ≤3 to ≤200 jobs, Polymer from ≤5 to ≤15 jobs, JobScore from ≤5 to ≤25 jobs, ApplicantStack from ≤5 to ≤15 jobs, Betterteam from ≤3 to ≤10 jobs, and VIVAHR from ≤3 to ≤10 jobs. Ashby stays inside ≤100 staff across all three phases.",
+        "Step 2 (Notice the monthly advantage on staged hiring): VIVAHR saves $1,124.00 by staying monthly during ramp-up, JobScore saves $336.00, and ApplicantStack saves $240.00. Even though annual discounts exist on paper, prepaying peak capacity for quiet months erases those discounts.",
+        "Step 3 (Identify the clear annual winners): Betterteam's 50% annual discount delivers $534.00 in savings even when buying the 20-job tier on day one. Ashby saves $480.00 because all 12 months sit in the same band. Polymer saves $128.00. JazzHR is essentially flat ($11.20 difference), meaning flexibility is nearly free.",
+        "Step 4 (Check total annual spread): Across the cheapest and most expensive full-featured stacks for this exact 18→65 employee growth path, cash spend spans from $1,079.88 (ApplicantStack monthly) and $1,254.00 (Betterteam annual) up to $8,256.00 (Workable + SMS) — a 7.6× gap."
+      ]
+    },
+    {
+      "heading": "Procurement Checklist: Five Tactics to Avoid Surprise Overages",
+      "paragraphs": [
+        "Before approving an ATS order form, apply these five practical safeguards. None require renegotiating enterprise custom terms; they simply prevent paying for idle seats or accidental tier bumps."
+      ],
+      "bullets": [
+        "Audit archived versus active requisitions weekly: On job-slot tools (JazzHR, JobScore, Polymer, VIVAHR, Betterteam, ApplicantStack), one forgotten internal backfill left open can push you into a tier costing $720 to $3,240 extra per year.",
+        "Sequence hiring batches intentionally: If your team runs 5 open jobs and needs to hire 2 more roles, closing the first 2 before opening the next 2 prevents triggering the 6th-job cliff on JobScore (+$270/mo) or Polymer (+$87/mo).",
+        "Negotiate band-protection windows at renewal: On headcount-band platforms (Workable at 20/100 staff, Ashby at 100 staff), ask whether mid-term headcount expansion triggers immediate proration or waits until annual renewal.",
+        "Budget add-ons up front: Verify whether candidate texting (such as Workable's +$89/mo SMS add-on), e-signatures, or advanced analytics sit outside the base plan price before comparing quotes side by side.",
+        "Check multi-year uplift caps and data-export formats: Always confirm how candidate pipelines, scorecards, and attachments export to CSV or JSON before signing an annual lock-in, and ask for written confirmation of renewal pricing."
+      ]
+    },
+    {
+      "heading": "Scope Note and Non-Legal Disclaimer",
+      "paragraphs": [
+        "Important notice: All pricing figures, band boundaries, plan names, and cost calculations in this guide are informational procurement references only, based on publicly listed vendor pricing verified on December 20, 2026. They do not constitute employment law advice, HR compliance guidance, tax advice, or EEO/GDPR/CCPA legal advice.",
+        "Hiring workflows, automated candidate screening, SMS messaging consent, background checks, and applicant data retention are regulated by federal, state, provincial, and international laws that change frequently. Consult qualified legal counsel and verify final commercial terms directly on each vendor's official website before executing a purchase order."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which ATS model is cheaper for a 50-person company with steady hiring?",
+      "a": "At 50 staff and 8 active jobs on annual billing, job-slot platforms cost substantially less in pure software fees: Betterteam is $69.50/mo ($834/yr), ApplicantStack is $109.99/mo ($1,319.88/yr), VIVAHR is $165/mo ($1,980/yr), Polymer is $186/mo ($2,232/yr), and JazzHR is $290/mo ($3,480/yr). By contrast, Ashby is $360/mo ($4,320/yr), JobScore is $399/mo ($4,788/yr), and Workable is $599/mo ($7,188/yr without SMS). Headcount-band platforms earn their higher price only when teams value bundled analytics, structured scheduling, or unlimited job slots."
+    },
+    {
+      "q": "Why does JazzHR jump nearly 250% between 3 and 4 active jobs?",
+      "a": "JazzHR's Hero tier ($83.33/mo annual, $1,000/yr) caps active postings at 3 jobs. Opening a 4th role moves the account to Plus ($290/mo annual, $3,480/yr), which unlocks up to 200 jobs. That single jump costs $2,480 more per year — yet once you are on Plus, slots 5 through 200 carry zero incremental base-plan cost."
+    },
+    {
+      "q": "Is Ashby or Workable less expensive as a company scales from 25 to 100 employees?",
+      "a": "In the catalog snapshot dated 2026-12-20, Ashby's Foundations band stays at $360/mo annual ($400/mo monthly) up to 100 employees, totaling $4,320/yr. Workable crosses its 20-employee boundary at hire #21, jumping from $299/mo to $599/mo annual ($7,188/yr), making Ashby $2,868/yr cheaper across the 21–100 employee window before Workable's optional +$89/mo texting add-on. Above 100 employees, both vendors shift sharply upward (Workable modeled at $719/mo annual; Ashby modeled at $900/mo annual — confirm custom enterprise terms directly)."
+    },
+    {
+      "q": "Does Betterteam really save 50% on annual billing?",
+      "a": "Yes, based on the verified catalog record from December 20, 2026: Betterteam charges $39 (1 job), $99 (3 jobs), $139 (10 jobs), $209 (20 jobs), and $398 (40 jobs) month-to-month, while annual billing halves each tier to $19.50, $49.50, $69.50, $104.50, and $199.00 per month equivalent. Even if a startup only needs the 20-job plan for the final four months of the year, locking the annual discount early often beats paying full monthly rates."
+    },
+    {
+      "q": "What happens if we hire slowly after locking an annual peak tier?",
+      "a": "Annual contracts protect you from mid-year rate increases, not over-provisioning. As our worked case study shows, prepaying VIVAHR's 12-job Grow tier ($3,984/yr) while running 3 and 6 jobs for eight months costs $1,124 more than staying on flexible monthly billing ($2,860/yr). Always check whether your annual discount actually exceeds the cost of unused months in a lower tier."
+    },
+    {
+      "q": "Where does Factorial fit among these core ATS platforms?",
+      "a": "Factorial is classified under core ATS in HireKittiwake's catalog because it bundles customizable recruiting pipelines into an SMB HR suite starting at $8/user/mo (Starter HR/ATS). Unlike fixed job-slot plans, your Factorial bill depends on whether you license only the hiring team (e.g., 5 seats = $40/mo) or roll out the HR suite to all employees (e.g., 50 staff = $400/mo)."
+    },
+    {
+      "q": "Are these ATS prices inclusive of job-board ad spend and background checks?",
+      "a": "No. Subscription rates cover ATS software access, not sponsored job placements (such as LinkedIn or Indeed promoted slots), third-party coding assessments, or background checks (which run $29.99–$94.99 per report on pay-as-you-go providers such as Checkr and GoodHire). Budget recruiting ad spend and screening credits separately."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Ashby Official Pricing (verified 2026-12-20)",
+      "url": "https://www.ashbyhq.com/pricing"
+    },
+    {
+      "label": "Workable Official Pricing (verified 2026-12-20)",
+      "url": "https://www.workable.com/pricing"
+    },
+    {
+      "label": "JazzHR Official Pricing (verified 2026-12-20)",
+      "url": "https://www.jazzhr.com/pricing/"
+    },
+    {
+      "label": "JobScore Official Pricing (verified 2026-12-20)",
+      "url": "https://www.jobscore.com/pricing/"
+    },
+    {
+      "label": "ApplicantStack Official Pricing (verified 2026-12-20)",
+      "url": "https://www.applicantstack.com/pricing/"
+    },
+    {
+      "label": "Betterteam Official Pricing (verified 2026-12-20)",
+      "url": "https://www.betterteam.com/pricing"
+    },
+    {
+      "label": "VIVAHR Official Pricing (verified 2026-12-20)",
+      "url": "https://vivahr.com/pricing/"
+    },
+    {
+      "label": "Polymer Official Pricing (verified 2026-12-20)",
+      "url": "https://www.polymer.co/pricing"
+    }
+  ]
+}

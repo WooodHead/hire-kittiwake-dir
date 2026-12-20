@@ -1,0 +1,218 @@
+{
+  "slug": "open-source-ats-and-self-hosted-hiring-guide-2026",
+  "title": "2026 开源 ATS 与自托管招聘系统选型指南",
+  "summary": "核查 Frappe HR、Horilla HR、OpenCATS、OrangeHRM 等全部活跃开源招聘仓库的原始许可与自托管成本。",
+  "publishedDate": "2026-12-20",
+  "sections": [
+    {
+      "heading": "目录概览与非法律意见声明",
+      "paragraphs": [
+        "在本站收录的 188 款招聘软件中，共核验出 23 个开源仓库（model: oss）。其中 19 个归入自托管开源分类，涵盖招聘跟踪系统（ATS）、完整人事/ERP 套件、招聘看板以及辅助小工具；另有 4 个位于相邻分类：技能测评分类下的 3 个代码评测引擎（Judge0、HUSTOJ、DOMjudge），以及面试协作分类下的 1 个预约工具（Easy!Appointments）。",
+        "截至 2026-12-20，这 23 个仓库累计拥有 95,577 个 GitHub 星标（扣除覆盖全业务线的 Odoo 主仓库 56,602 星标后，其余 22 个仓库合计 38,975 星标）。维护活跃度方面，20 个仓库在 2026 年有代码推送（其中 19 个集中在 2026-11-14 至 2026-12-20 之间），1 个最后更新于 2025 年，2 个停留在 2021 年及更早。",
+        "重要声明：本指南中的许可说明、仓库活跃度分级与自托管运维费用测算仅供采购信息参考，不构成法律意见、开源许可审查结论、劳动法建议、人力资源合规意见或 EEO/GDPR 法律意见。在修改源码、对外提供托管服务或处理候选人隐私数据前，请务必咨询持牌法律顾问。"
+      ],
+      "bullets": [
+        "23 个已核验仓库的许可分布：GPL-3.0 占 7 个、MIT 占 6 个、AGPL-3.0 占 3 个、Apache-2.0 占 2 个、GPL-2.0 占 2 个、LGPL-3.0 占 1 个、LGPL-2.1 占 1 个、MPL-2.0 / CPL-1.1 双许可占 1 个。",
+        "分类分布：自托管开源分类 19 个、技能测评分类 3 个、面试协作分类 1 个。",
+        "更新分布：2026 年有更新 20 个、2025 年更新 1 个（SpotAxis）、长期未更新 2 个（Sentrifugo 2021-07-02、Jobberbase 2019-01-19）。"
+      ]
+    },
+    {
+      "heading": "全部 23 个已核验开源招聘项目总表",
+      "paragraphs": [
+        "下表按 GitHub 星标数从高到低，逐项列出目录中全部 23 个开源项目的仓库名、已核验原始许可、星标数、最近推送日期与主要适用场景。需要留意的是，Odoo Recruitment 与 Frappe HR 等综合套件的星标反映整个平台热度，并不等同于纯招聘模块的单独体量。"
+      ],
+      "table": {
+        "headers": [
+          "项目名称",
+          "所属分类",
+          "GitHub 仓库",
+          "已核验许可",
+          "星标数",
+          "最近推送",
+          "主要定位"
+        ],
+        "rows": [
+          ["Odoo Recruitment", "oss-self-hosted", "odoo/odoo", "LGPL-3.0", "56,602", "2026-12-20", "含招聘模块的综合 ERP 套件"],
+          ["Frappe HR", "oss-self-hosted", "frappe/hrms", "GPL-3.0", "9,312", "2026-12-20", "开源人事、薪酬与招聘管理"],
+          ["Ever Gauzy", "oss-self-hosted", "ever-co/gauzy", "AGPL-3.0", "8,969", "2026-12-20", "ERP/CRM/HRM/ATS/项目管理综合平台"],
+          ["Easy!Appointments", "interview-ops", "alextselegidis/easyappointments", "GPL-3.0", "4,560", "2026-12-18", "自托管面试与日程预约系统"],
+          ["Judge0", "assessment-testing", "judge0/judge0", "GPL-3.0", "4,542", "2026-12-20", "沙箱化在线代码执行服务"],
+          ["HUSTOJ", "assessment-testing", "zhblue/hustoj", "GPL-2.0", "3,839", "2026-12-19", "编程竞赛与在线判题系统"],
+          ["Horilla HR", "oss-self-hosted", "horilla/horilla-hr", "LGPL-2.1", "1,572", "2026-12-20", "开源人事与招聘软件"],
+          ["OrangeHRM", "oss-self-hosted", "orangehrm/orangehrm", "GPL-3.0", "1,169", "2026-12-15", "功能较全的人力资源管理系统"],
+          ["DOMjudge", "assessment-testing", "DOMjudge/domjudge", "GPL-2.0", "931", "2026-12-20", "编程比赛评审与判题系统"],
+          ["WP Job Manager", "oss-self-hosted", "Automattic/WP-Job-Manager", "GPL-3.0", "894", "2026-12-15", "WordPress 职位发布插件"],
+          ["OpenCATS", "oss-self-hosted", "opencats/OpenCATS", "MPL-2.0 / CPL-1.1", "800", "2026-12-19", "专职 ATS 与猎头机构 CRM"],
+          ["IceHrm", "oss-self-hosted", "gamonoid/icehrm", "GPL-3.0", "743", "2026-12-17", "员工与人事管理平台"],
+          ["Sentrifugo", "oss-self-hosted", "sapplica/sentrifugo", "GPL-3.0", "544", "2021-07-02", "较老 HRMS（自 2021 年无推送）"],
+          ["MintHCM", "oss-self-hosted", "minthcm/minthcm", "AGPL-3.0", "441", "2026-12-13", "支持 AI 与 MCP 接入的人力平台"],
+          ["Jobberbase", "oss-self-hosted", "jobberbase/jobberbase", "MIT", "283", "2019-01-19", "较老招聘看板（自 2019 年无推送）"],
+          ["AIBF Bias Firewall", "oss-self-hosted", "jbarach2012/AIBF_API", "Apache-2.0", "197", "2026-07-07", "ATS 偏见检测与审计接口"],
+          ["OpenATS", "oss-self-hosted", "chamals3n4/OpenATS", "Apache-2.0", "54", "2026-12-13", "开源招聘与雇佣平台"],
+          ["Job Radar", "oss-self-hosted", "maccydee/job-radar", "MIT", "43", "2026-12-20", "雇主官网职位监控工具"],
+          ["SpotAxis", "oss-self-hosted", "Assystant/SpotAxis", "MIT", "35", "2025-10-06", "轻量开源 ATS（2025 年 10 月更新）"],
+          ["Harly", "oss-self-hosted", "Vytral/harly", "MIT", "25", "2026-12-17", "现代风格自托管 ATS 替代方案"],
+          ["Source ATS", "oss-self-hosted", "academy-ux/openats", "AGPL-3.0", "8", "2026-11-14", "含招聘站、评分表与录用单"],
+          ["CandidLens", "oss-self-hosted", "abhay-yemekar/candidlens", "MIT", "8", "2026-12-16", "附证据依据的候选人评分工具"],
+          ["The Talent App", "oss-self-hosted", "vikashsparxit/the-talent-app", "MIT", "6", "2026-12-17", "面向小团队与猎头的 ATS"]
+        ]
+      }
+    },
+    {
+      "heading": "原始许可分层：宽松许可、弱互惠许可与强互惠许可",
+      "paragraphs": [
+        "不少采购团队误把“GitHub 免费下载”等同于“可以随意闭源修改并对外售卖”。事实上，企业仅供内部使用、二次修改后内用，以及封装后向外部客户收费提供，三者在开源许可下触发的义务差异极大。",
+        "下表把全部 23 个仓库按许可强度分为四组。尤其需要留意 OpenCATS 的 MPL-2.0 / CPL-1.1 双许可（文件级弱互惠）、Horilla HR 的 LGPL-2.1、Odoo Recruitment 的 LGPL-3.0、Frappe HR 的 GPL-3.0，以及 Ever Gauzy、MintHCM 和 Source ATS 使用的 AGPL-3.0（修改版哪怕仅通过网络供他人访问，也可能触发源码公开义务）。具体合规边界请由法律顾问核定。"
+      ],
+      "table": {
+        "headers": [
+          "许可层级",
+          "仓库数",
+          "具体许可与对应项目",
+          "采购与分发核心注意项"
+        ],
+        "rows": [
+          ["宽松许可", "8", "MIT（6）：Jobberbase、Job Radar、SpotAxis、Harly、CandidLens、The Talent App。Apache-2.0（2）：AIBF Bias Firewall、OpenATS。", "对内部改造和商业集成最友好，通常保留版权与声明即可（Apache-2.0 另附专利授权条款）。"],
+          ["弱互惠 / 文件级互惠", "3", "LGPL-3.0（1）：Odoo Recruitment。LGPL-2.1（1）：Horilla HR。MPL-2.0 / CPL-1.1 双许可（1）：OpenCATS。", "若对外分发修改后的受保护文件或库文件，通常需公开相应改动；独立外部扩展模块受限范围相对较窄。"],
+          ["强互惠（GPL）", "9", "GPL-3.0（7）：Frappe HR、Easy!Appointments、Judge0、OrangeHRM、WP Job Manager、IceHrm、Sentrifugo。GPL-2.0（2）：HUSTOJ、DOMjudge。", "若对外分发衍生作品，须以兼容 GPL 条款开源；仅限企业内部自用一般不触发对外分发义务。"],
+          ["网络强互惠（AGPL）", "3", "AGPL-3.0（3）：Ever Gauzy、MintHCM、Source ATS。", "用户通过网络访问修改版本即可能触发公开源码义务，对外开放客户门户的猎头或 SaaS 厂商需重点审查。"]
+        ]
+      },
+      "bullets": [
+        "若计划基于开源项目做闭源商业产品或面向客户的品牌门户，应优先评估宽松许可项目（OpenATS、Harly、The Talent App、AIBF Bias Firewall、CandidLens），谨慎直接改造 AGPL-3.0 项目（Ever Gauzy、MintHCM、Source ATS）。",
+        "若仅限公司内部招聘团队部署使用，Frappe HR（9,312 星标）、OrangeHRM（1,169 星标）、IceHrm（743 星标）与 Easy!Appointments（4,560 星标）均拥有较成熟的社区生态。",
+        "接入 OpenCATS 的历史插件前，请逐个核对文件头声明，确认遵循 MPL-2.0 还是 CPL-1.1 条款。"
+      ]
+    },
+    {
+      "heading": "仓库活跃度分级与停更项目风险",
+      "paragraphs": [
+        "单看星标数容易误判风险。Jobberbase 仍有 283 个星标，但最后一次代码推送停在 2019-01-19；Sentrifugo 有 544 个星标，却自 2021-07-02 起再未推送。把面向公网的简历上传表单运行在长期失修的旧框架上，会增加漏洞暴露、依赖失效和人工排障成本。",
+        "按 2026-12-20 核查的最近推送时间与星标规模，下表将 23 个仓库划分为三档，便于初选时快速排除高风险项目。"
+      ],
+      "table": {
+        "headers": [
+          "活跃度档位",
+          "划分标准（截至 2026-12-20）",
+          "包含项目（精确星标与推送日期）",
+          "选型建议"
+        ],
+        "rows": [
+          ["第一档：活跃主力", "2026 年 12 月有推送且星标 ≥ 400", "Odoo Recruitment（56,602；2026-12-20）、Frappe HR（9,312；2026-12-20）、Ever Gauzy（8,969；2026-12-20）、Easy!Appointments（4,560；2026-12-18）、Judge0（4,542；2026-12-20）、HUSTOJ（3,839；2026-12-19）、Horilla HR（1,572；2026-12-20）、OrangeHRM（1,169；2026-12-15）、DOMjudge（931；2026-12-20）、WP Job Manager（894；2026-12-15）、OpenCATS（800；2026-12-19）、IceHrm（743；2026-12-17）、MintHCM（441；2026-12-13）", "优先纳入正式试用、文档核查与长期维护名单。"],
+          ["第二档：细分 / 新兴活跃", "2026 年有推送且星标 < 400", "AIBF Bias Firewall（197；2026-07-07）、OpenATS（54；2026-12-13）、Job Radar（43；2026-12-20）、Harly（25；2026-12-17）、Source ATS（8；2026-11-14）、CandidLens（8；2026-12-16）、The Talent App（6；2026-12-17）", "先在测试环境验证；适合轻量现代化技术栈、AI 偏见审查或二次开发，但须预期社区人力较小。"],
+          ["第三档：停更 / 需谨慎", "最后推送在 2025 年或更早", "SpotAxis（35；2025-10-06）、Sentrifugo（544；2021-07-02）、Jobberbase（283；2019-01-19）", "不建议将 Sentrifugo 与 Jobberbase 直接用于公网简历收集；选用 SpotAxis 前须核查近期维护计划。"]
+        ]
+      },
+      "bullets": [
+        "在专注猎头与招聘跟踪的纯 ATS 项目中，OpenCATS（800 星标，2026-12-19 更新）依然是最活跃的独立选型之一。",
+        "希望招聘流程与入职、考勤、薪酬放在同一系统里的企业，通常会在 Frappe HR（9,312 星标）、Horilla HR（1,572 星标）、OrangeHRM（1,169 星标）与 Odoo Recruitment（56,602 星标）之间对比。",
+        "AIBF Bias Firewall（偏见审计接口）、CandidLens（带证据的评分工具）、Judge0（代码执行沙箱）与 Easy!Appointments（日程预约）适合作为配套模块组合使用。"
+      ]
+    },
+    {
+      "heading": "实战测算：自托管服务器与运维总成本对比 Workable 与 JazzHR",
+      "paragraphs": [
+        "开源软件本身免收许可费，但自托管服务器、备份、邮件投递与工程师工时都要花真金白银。下面将目录中已核验的商业报价（Workable 与 JazzHR）与两组明确标注为测算假设的自托管预算进行三年期对比（各地云价与人工费率不同，请按自身实际情况替换）。",
+        "假设方案 A——小团队自托管（20 人规模、3 个在招岗位）：一台 4 vCPU / 8 GB 云服务器含自动备份、域名与发信服务约 $45/月（$540/年）；首次部署 16 小时 × $75/小时 = $1,200；日常安全补丁、升级与故障处理按每月 4 小时 × $75/小时 = $3,600/年。由此算出：首年 $540 + $1,200 + $3,600 = $5,340；次年起 $4,140/年；三年合计 $5,340 + $4,140 + $4,140 = $13,620。",
+        "假设方案 B——中型团队高可用自托管（60 人规模、8 个在招岗位）：托管数据库、测试环境、异地备份、监控与发信服务约 $180/月（$2,160/年）；首次部署与单点登录集成 40 小时 × $90/小时 = $3,600；日常维护每月 8 小时 × $90/小时 = $8,640/年。由此算出：首年 $2,160 + $3,600 + $8,640 = $14,400；次年起 $10,800/年；三年合计 $14,400 + $10,800 + $10,800 = $36,000。"
+      ],
+      "table": {
+        "headers": [
+          "方案（规模 / 档位）",
+          "首年费用",
+          "次年起年费",
+          "三年总支出",
+          "数据来源状态",
+          "打平商业报价的年度运维工时上限"
+        ],
+        "rows": [
+          ["JazzHR Hero（≤3 岗位，年付）", "$1,000.00", "$1,000.00", "$3,000.00", "已核验目录（月付 $1,315.68/年）", "扣除 $540 服务器后仅余约 6.13 小时/年（$75/时）"],
+          ["Workable Standard（≤20 人，年付）", "$3,588.00", "$3,588.00", "$10,764.00", "已核验目录（月付 $4,308.00/年）", "($3,588 - $540) ÷ $75 = 40.64 小时/年（约 3.39 小时/月）"],
+          ["小团队自托管假设（20 人）", "$5,340.00", "$4,140.00", "$13,620.00", "测算假设（$45/月、$75/小时）", "基准：日常 48 小时/年 + 首次部署 16 小时"],
+          ["JazzHR Plus（≤200 岗位，年付）", "$3,480.00", "$3,480.00", "$10,440.00", "已核验目录（月付 $4,578.96/年）", "($3,480 - $2,160) ÷ $90 = 14.67 小时/年（约 1.22 小时/月）"],
+          ["Workable Premier（21–100 人，年付）", "$7,188.00", "$7,188.00", "$21,564.00", "已核验目录（月付 $8,628.00/年）", "($7,188 - $2,160) ÷ $90 = 55.87 小时/年（约 4.66 小时/月）"],
+          ["Workable Premier + 短信（+$89/月）", "$8,256.00", "$8,256.00", "$24,768.00", "已核验目录（$7,188 + $1,068/年）", "($8,256 - $2,160) ÷ $90 = 67.73 小时/年（约 5.64 小时/月）"],
+          ["中型团队自托管假设（60 人）", "$14,400.00", "$10,800.00", "$36,000.00", "测算假设（$180/月、$90/小时）", "基准：日常 96 小时/年 + 首次部署 40 小时"],
+          ["JazzHR Pro（不限岗位，年付）", "$5,508.00", "$5,508.00", "$16,524.00", "已核验目录（月付 $7,247.40/年）", "($5,508 - $2,160) ÷ $90 = 37.20 小时/年（约 3.10 小时/月）"],
+          ["Workable Enterprise（101–1,000 人，年付）", "$8,628.00", "$8,628.00", "$25,884.00", "已核验目录（月付 $10,356.00/年）", "($8,628 - $2,160) ÷ $90 = 71.87 小时/年（约 5.99 小时/月）"]
+        ]
+      },
+      "bullets": [
+        "坦白结论：只要按真实市场价计入工程师工时（$75–$90/小时），自托管在纯现金成本上往往拼不过固定收费的中小企业 SaaS（例如 JazzHR Plus 年付 $3,480、Workable Premier 年付 $7,188），除非团队能把月均维护控制在 4.66 小时以内（对标 Workable Premier）或 1.22 小时以内（对标 JazzHR Plus）。",
+        "自托管的真正优势在于四点：数据完全留在自有服务器以满足合规或保密要求、员工规模突破千人后避免按人头涨价、可与现有 ERP/人事系统深度定制（Frappe HR、Odoo、Horilla HR），以及依托 MIT/Apache-2.0 宽松许可构建自有内部或对外产品。",
+        "如果公司本来就维护着成熟容器集群与运维团队，新增一套招聘应用的边际人工会显著下降，此时自托管的经济性会明显改善。"
+      ]
+    },
+    {
+      "heading": "组合部署建议与上线核查清单",
+      "paragraphs": [
+        "单个开源项目很难覆盖商业软件的全部模块，实践中常采用主系统加轻量工具的组合方式。例如以 Frappe HR 或 OpenCATS 作为候选人主数据库，搭配 Easy!Appointments 处理面试预约、Judge0 承担沙箱代码测试、AIBF Bias Firewall 做决策偏见审计，即可在免席位费的前提下搭建完整的内部研发招聘流程。"
+      ],
+      "bullets": [
+        "邮件送达率：正式发送面试邀请与拒信前，务必配置带认证的发信服务（SPF、DKIM、DMARC），防止通知落入垃圾箱。",
+        "附件与安全防护：简历上传接口应限制文件大小、开启病毒查杀、强制 TLS 加密并使用隔离对象存储，老牌 PHP 项目（如 OpenCATS、WP Job Manager）尤其需要严格加固。",
+        "备份与恢复演练：每天自动备份加密数据库与简历附件，并每季度在独立服务器上实测一次恢复流程。",
+        "隐私删除流程：建立到期清理候选人简历的定期操作步骤，以配合 GDPR 等当地隐私保存期限要求（具体年限请咨询法律顾问）。",
+        "版本升级规范：固定发布版本标签，先在测试环境演练数据库迁移，并持续关注上游安全公告。"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "猎头机构与企业内部 HR 分别更适合选哪款开源 ATS？",
+      "a": "猎头机构通常优先看 OpenCATS（800 星标，2026-12-19 更新，MPL-2.0 / CPL-1.1），它是专门面向猎头与外部招聘的 ATS/CRM；也可关注较新的 MIT 许可项目 The Talent App（6 星标，2026-12-17 更新）。企业内部 HR 若希望把招聘、入职、休假和薪酬放在一起，Frappe HR（9,312 星标，GPL-3.0）、Horilla HR（1,572 星标，LGPL-2.1）、OrangeHRM（1,169 星标，GPL-3.0）或 Odoo Recruitment（56,602 星标，LGPL-3.0）更契合。"
+    },
+    {
+      "q": "OpenCATS 的双许可与 Frappe HR、Ever Gauzy 有什么区别？",
+      "a": "OpenCATS 采用 MPL-2.0 / CPL-1.1 双许可（文件级弱互惠），对外分发修改过的受保护文件时需公开对应文件改动，但独立外围集成受限相对较轻。Frappe HR 为 GPL-3.0（强互惠，对外分发衍生作品时触发）。Ever Gauzy、MintHCM 与 Source ATS 为 AGPL-3.0（网络强互惠），哪怕仅通过网络向用户提供修改版访问，也可能触发源码公开义务。商用前请咨询专业法律顾问。"
+    },
+    {
+      "q": "目录中哪些开源招聘项目属于 MIT 或 Apache-2.0 宽松许可？",
+      "a": "23 个已核验仓库中有 8 个采用宽松许可：6 个为 MIT（Jobberbase、Job Radar、SpotAxis、Harly、CandidLens、The Talent App），2 个为 Apache-2.0（AIBF Bias Firewall、OpenATS）。选型时需同时核对更新日期，因为 Jobberbase 停在 2019-01-19，SpotAxis 停在 2025-10-06。"
+    },
+    {
+      "q": "自托管开源 ATS 真的比 Workable 或 JazzHR 更省钱吗？",
+      "a": "计入真实工程人工后未必更省。按测算假设（托管基础设施 $180/月 + 每月 8 小时运维按 $90/小时），60 人团队自托管首年 $14,400、次年起 $10,800/年，高于 JazzHR Plus 年付 $3,480/年、JazzHR Pro 年付 $5,508/年、Workable Premier 年付 $7,188/年乃至 Workable Enterprise 年付 $8,628/年。只有借助共享运维把边际工时压到每月 4.66 小时以下（对比 Workable Premier），或把数据私有与深度定制视为核心需求时，自托管才更具综合优势。"
+    },
+    {
+      "q": "Sentrifugo 和 Jobberbase 还能放心用于新项目吗？",
+      "a": "需要谨慎。截至 2026-12-20，Sentrifugo（GPL-3.0，544 星标）最后推送于 2021-07-02，Jobberbase（MIT，283 星标）最后推送于 2019-01-19。对于面向外部候选人收集简历的公网站点，优先采用 2026 年仍在积极维护的 WP Job Manager、Frappe HR、Horilla HR、OpenCATS 或 OpenATS 会安全得多。"
+    },
+    {
+      "q": "开源项目能完全替代 HackerRank 或 SavvyCal 吗？",
+      "a": "仅能部分替代。Judge0（GPL-3.0，4,542 星标）、HUSTOJ（GPL-2.0，3,839 星标）与 DOMjudge（GPL-2.0，931 星标）可搭建代码判题环境，前提是团队自行准备试题与前端页面；Easy!Appointments（GPL-3.0，4,560 星标）可承担自托管面试预约。但它们不含商业题库、防作弊监考以及企业级日历支持。"
+    },
+    {
+      "q": "本指南的内容能否替代开源许可审查或 GDPR 合规法律意见？",
+      "a": "不能。文中的许可摘要、活跃度判断和自托管总成本测算仅供采购信息参考，不构成法律意见、软件许可结论、劳动法或 EEO/GDPR 合规建议。"
+    }
+  ],
+  "sources": [
+    { "label": "Odoo Recruitment（GitHub）", "url": "https://github.com/odoo/odoo" },
+    { "label": "Frappe HR（GitHub）", "url": "https://github.com/frappe/hrms" },
+    { "label": "Ever Gauzy（GitHub）", "url": "https://github.com/ever-co/gauzy" },
+    { "label": "Easy!Appointments（GitHub）", "url": "https://github.com/alextselegidis/easyappointments" },
+    { "label": "Judge0（GitHub）", "url": "https://github.com/judge0/judge0" },
+    { "label": "HUSTOJ（GitHub）", "url": "https://github.com/zhblue/hustoj" },
+    { "label": "Horilla HR（GitHub）", "url": "https://github.com/horilla/horilla-hr" },
+    { "label": "OrangeHRM（GitHub）", "url": "https://github.com/orangehrm/orangehrm" },
+    { "label": "DOMjudge（GitHub）", "url": "https://github.com/DOMjudge/domjudge" },
+    { "label": "WP Job Manager（GitHub）", "url": "https://github.com/Automattic/WP-Job-Manager" },
+    { "label": "OpenCATS（GitHub）", "url": "https://github.com/opencats/OpenCATS" },
+    { "label": "IceHrm（GitHub）", "url": "https://github.com/gamonoid/icehrm" },
+    { "label": "Sentrifugo（GitHub）", "url": "https://github.com/sapplica/sentrifugo" },
+    { "label": "MintHCM（GitHub）", "url": "https://github.com/minthcm/minthcm" },
+    { "label": "Jobberbase（GitHub）", "url": "https://github.com/jobberbase/jobberbase" },
+    { "label": "AIBF Bias Firewall（GitHub）", "url": "https://github.com/jbarach2012/AIBF_API" },
+    { "label": "OpenATS（GitHub）", "url": "https://github.com/chamals3n4/OpenATS" },
+    { "label": "Job Radar（GitHub）", "url": "https://github.com/maccydee/job-radar" },
+    { "label": "SpotAxis（GitHub）", "url": "https://github.com/Assystant/SpotAxis" },
+    { "label": "Harly（GitHub）", "url": "https://github.com/Vytral/harly" },
+    { "label": "Source ATS（GitHub）", "url": "https://github.com/academy-ux/openats" },
+    { "label": "CandidLens（GitHub）", "url": "https://github.com/abhay-yemekar/candidlens" },
+    { "label": "The Talent App（GitHub）", "url": "https://github.com/vikashsparxit/the-talent-app" },
+    { "label": "Workable 官方定价页", "url": "https://www.workable.com/pricing" },
+    { "label": "JazzHR 官方定价页", "url": "https://www.jazzhr.com/pricing/" }
+  ]
+}

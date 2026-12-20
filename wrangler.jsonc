@@ -1,0 +1,51 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "hire-kittiwake-dir",
+  "compatibility_date": "2025-11-18",
+  "compatibility_flags": ["nodejs_compat"],
+  "main": "src/worker/index.ts",
+  "assets": {
+    "binding": "ASSETS",
+    "directory": "dist/client"
+  },
+  "observability": { "enabled": true },
+  "triggers": { "crons": ["17 6 * * *"] },
+  "env": {
+    "dev": {
+      "name": "hire-kittiwake-dir-dev",
+      "routes": [{ "pattern": "hirekittiwake-dev.windseed.app/*", "zone_name": "windseed.app" }],
+      "vars": {
+        "SITE_STAGE": "dev",
+        "WINDSEED_ACCOUNT_ORIGIN": "https://dev.windseed.app",
+        "INDEXNOW_KEY": "ef05aad9beeb88c4be19320b8402cf67"
+      },
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "hire-kittiwake-dir-db-dev",
+          "database_id": "52fe902e-c2fa-4d7d-8b9b-8d50a6bc7780",
+          "migrations_dir": "migrations"
+        }
+      ],
+      "services": [{ "binding": "WINDSEED_AUTH", "service": "windseed-app-dev" }]
+    },
+    "prod": {
+      "name": "hire-kittiwake-dir",
+      "routes": [{ "pattern": "hirekittiwake.windseed.app/*", "zone_name": "windseed.app" }],
+      "vars": {
+        "SITE_STAGE": "prod",
+        "WINDSEED_ACCOUNT_ORIGIN": "https://windseed.app",
+        "INDEXNOW_KEY": "ef05aad9beeb88c4be19320b8402cf67"
+      },
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "hire-kittiwake-dir-db",
+          "database_id": "e1583b09-9b57-408e-bbdc-c017d75cd839",
+          "migrations_dir": "migrations"
+        }
+      ],
+      "services": [{ "binding": "WINDSEED_AUTH", "service": "windseed-app" }]
+    }
+  }
+}
