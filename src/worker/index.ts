@@ -129,11 +129,21 @@ export default {
     if (!knownBarePaths.has(barePath)) {
       return new Response(NOT_FOUND_HTML(locale === "zh" || locale === "zh-tw"), {
         status: 404,
-        headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-store" },
+        headers: {
+          "Content-Type": "text/html; charset=utf-8",
+          "Cache-Control": "no-store",
+          "X-Robots-Tag": "noindex, nofollow",
+        },
       });
     }
 
-    return handler.fetch(request);
+    const resp = await handler.fetch(request);
+    if (url.hostname !== "hirekittiwake.windseed.app" || resp.status === 404) {
+      const headers = new Headers(resp.headers);
+      headers.set("X-Robots-Tag", "noindex, nofollow");
+      return new Response(resp.body, { status: resp.status, headers });
+    }
+    return resp;
   },
 
   async scheduled(_event: ScheduledEvent, env: Env, ctx: ExecutionContext): Promise<void> {
