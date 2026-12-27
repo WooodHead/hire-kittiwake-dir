@@ -31,7 +31,10 @@
     },
     "prod": {
       "name": "hire-kittiwake-dir",
-      "routes": [{ "pattern": "hirekittiwake.windseed.app/*", "zone_name": "windseed.app" }],
+      "routes": [
+        { "pattern": "hirekittiwake.windseed.app/*", "zone_name": "windseed.app" },
+        { "pattern": "hirekittiwake-dev.windseed.app/*", "zone_name": "windseed.app" }
+      ],
       "vars": {
         "SITE_STAGE": "prod",
         "WINDSEED_ACCOUNT_ORIGIN": "https://windseed.app",
